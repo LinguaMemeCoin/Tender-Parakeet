@@ -1,556 +1,397 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tender Parakeet — Project Lingua</title>
-    
-    <!-- FUENTES OFICIALES DE ALTA MAR -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@700;900&family=Inter:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
-    
-    <!-- CDN VECTORIAL DE ICONOS -->
-    <link rel="stylesheet" href="https://cloudflare.com" crossorigin="anonymous" referrerpolicy="no-referrer">
-    
-    <!-- CONEXIÓN DE ESTILOS Y MOTOR BILINGÜE -->
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tender Parakeet ($THND) — Project Lingua</title>
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com" rel="stylesheet">
+<link rel="stylesheet" href="https://cloudflare.com" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
 
-    <!-- CABECERA STICKY UNIFICADA -->
-    <header class="header-container">
-        
-        <!-- Fila 1: Panel de Control Web3 Simétrico -->
-        <nav class="nav-control-panel">
-            
-            <!-- Ala Izquierda -->
-            <div class="nav-wing-left">
-                <a href="https://robinhood.com" target="_blank" rel="noopener noreferrer" class="nav-btn-robust cyan-glow" data-translate data-en="CRYPTO HOSPITAL" data-es="EL HOSPITAL CRIPTO">
-                    <i class="fa-solid fa-hospital"></i> CRYPTO HOSPITAL
-                </a>
-                <a href="https://ponsfamily.com" target="_blank" rel="noopener noreferrer" class="nav-btn-robust green-led" data-translate data-en="ON-CHAIN LAB" data-es="LABORATORIO ON-CHAIN">
-                    <i class="fa-solid fa-flask"></i> ON-CHAIN LAB <span class="led"></span>
-                </a>
-                <div class="nav-btn-robust ethereum-purple" id="btn-eth-info" data-translate data-en="RH-ETH (ID: 4663)" data-es="ETH-RH (RED 4663)">
-                    <i class="fa-brands fa-ethereum"></i> RH-ETH (ID: 4663)
-                </div>
-                <a href="https://blockscout.com" target="_blank" rel="noopener noreferrer" class="nav-btn-robust gabbar-gold" data-translate data-en="THE PERISCOPE" data-es="EL PERISCOPIO">
-                    <i class="fa-solid fa-binoculars"></i> THE PERISCOPE
-                </a>
-            </div>
-            
-            <!-- Centro -->
-            <div class="nav-brand-center">
-                <span class="brand-top">TENDER</span>
-                <span class="brand-bottom">PARAKEET</span>
-            </div>
-            
-            <!-- Ala Derecha -->
-            <div class="nav-wing-right">
-                <a href="https://binance.com" target="_blank" rel="noopener noreferrer" class="nav-btn-robust binance-yellow" data-translate data-en="THE CLINIC (SQUARE)" data-es="LA CONSULTA (SQUARE)">
-                    <i class="fa-solid fa-stethoscope"></i> THE CLINIC (SQUARE)
-                </a>
-                <a href="https://warpcast.com" target="_blank" rel="noopener noreferrer" class="nav-btn-robust lingua-white" data-translate data-en="THE APOTHECARY" data-es="EL BOTICARIO">
-                    <i class="fa-solid fa-mortar-pestle"></i> THE APOTHECARY
-                </a>
-                <a href="https://uniswap.org" target="_blank" rel="noopener noreferrer" class="nav-btn-robust uniswap-pink" data-translate data-en="FREE PORT UNISWAP" data-es="PUERTO LIBRE UNISWAP">
-                    <i class="fa-solid fa-anchor"></i> FREE PORT UNISWAP
-                </a>
-                <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="nav-btn-robust telegram-blue" data-translate data-en="WAITING ROOM (TG)" data-es="SALA DE ESPERA (TG)">
-                    <i class="fa-brands fa-telegram"></i> WAITING ROOM (TG)
-                </a>
-                <button class="nav-btn-robust language-toggle-btn" id="lang-switcher">
-                    <i class="fa-solid fa-language"></i> <span id="lang-label">EN</span>
-                </button>
-            </div>
-        </nav>
+<header class="header-container">
+<div class="nav-tools-bar">
+<div class="tools-group-left">
+<a href="https://blockscout.com" target="_blank" rel="noopener noreferrer" class="tool-btn cyan-glow" data-translate data-es="🔭 El Periscopio (Blockscout)" data-en="🔭 The Periscope (Blockscout)">🔭 El Periscopio (Blockscout)</a>
+<a href="https://etherscan.io" target="_blank" rel="noopener noreferrer" class="tool-btn cyan-glow" data-translate data-es="🔍 RobinScan" data-en="🔍 RobinScan">🔍 RobinScan</a>
+<a href="https://ponsfamily.com" target="_blank" rel="noopener noreferrer" class="tool-btn green-led" data-translate data-es="🧪 Curva Oficial (Pons)" data-en="🧪 Official Curve (Pons)"><span class="led"></span> 🧪 Curva Oficial (Pons)</a>
+<a href="https://uniswap.org" target="_blank" rel="noopener noreferrer" class="tool-btn uniswap-pink" data-translate data-es="🦄 Uniswap" data-en="🦄 Uniswap">🦄 Uniswap</a>
+</div>
+<div class="tools-group-right">
+<a href="https://binance.com" target="_blank" rel="noopener noreferrer" class="tool-btn binance-yellow" data-translate data-es="🩺 La Clínica (@LinguaMemeCoin)" data-en="🩺 The Clinic (@LinguaMemeCoin)">🩺 La Clínica (@LinguaMemeCoin)</a>
+<button type="button" class="tool-btn gold-outline soon-badge" id="btn-farcaster-soon" data-translate data-es="⚗️ El Boticario (Próximamente)" data-en="⚗️ The Apothecary (Coming Soon)">⚗️ El Boticario (Próximamente)</button>
+<a href="https://github.com" target="_blank" rel="noopener noreferrer" class="tool-btn gold-outline">📜 README.md</a>
+<button type="button" class="tool-btn language-toggle-btn" id="lang-switcher">🌐 <span id="lang-label">ES</span></button>
+</div>
+</div>
 
-        <!-- Fila 2: Banner de Logos del Proyecto -->
-        <div class="nav-project-banner">
-            <div class="banner-logo-container border-esmeralda">
-                <img src="assets/tender-emblema.png" alt="Logo Oficial Tender Parakeet" class="project-logo-hd">
-            </div>
-            <div class="banner-text-center">
-                <h2>TENDER PARAKEET</h2>
-                <div class="banner-divider"></div>
-                <h3 data-translate data-en="PROJECT LINGUA" data-es="PROYECTO DE LINGUA">PROJECT LINGUA</h3>
-            </div>
-            <div class="banner-logo-container border-cyan">
-                <img src="assets/lingua-capitan.png" alt="Logo Oficial Proyecto de Lingua" class="project-logo-hd">
-            </div>
-        </div>
-    </header>
-    <!-- CUERPO PRINCIPAL DEL OCÉANO -->
-    <main class="ocean-container">
+<div class="translation-notice-bar" id="translation-notice">
+Originally written in Spanish · Automated English translation (please report any translation error via Binance Square @LinguaMemeCoin).
+</div>
 
-        <!-- ==========================================================================
-             SECCIÓN 1: LA ISLA DEL CONOCIMIENTO (ORIGEN Y MISIÓN)
-             ========================================================================== -->
-        <section class="pergamino-manifiesto-guerra">
-            <h3 class="tactics-title" data-translate 
-                data-en="🧭 THE ISLAND OF KNOWLEDGE: OUR ORIGIN & MISSION" 
-                data-es="🧭 LA ISLA DEL CONOCIMIENTO: NUESTRO ORIGEN Y MISIÓN">
-                🧭 THE ISLAND OF KNOWLEDGE: OUR ORIGIN & MISSION
-            </h3>
-            
-            <p class="manifesto-intro" data-translate 
-                data-en="<strong>What we do and why we do it?</strong> Tender Parakeet (Project Lingua) was born in Honduras with a $0 budget, driven by one simple truth: the crypto space is flooded with traps, FOMO, and fake promises engineered to drain everyday people's wallets." 
-                data-es="<strong>¿Qué hacemos y por qué lo hacemos?</strong> Tender Parakeet (Project Lingua) nació en Honduras con $0 de presupuesto, impulsado por una verdad simple: el mundo cripto está lleno de trampas, FOMO y promesas falsas diseñadas para quitarle su dinero a la gente común.">
-                <strong>What we do and why we do it?</strong> Tender Parakeet (Project Lingua) was born in Honduras with a $0 budget, driven by one simple truth: the crypto space is flooded with traps, FOMO, and fake promises engineered to drain everyday people's wallets.
-            </p>
+<div class="nav-project-banner">
+<div class="banner-logo-container border-esmeralda">
+<img src="assets/tender-emblema.png" alt="Logo Oficial Tender Parakeet" class="project-logo-hd">
+</div>
+<div class="banner-text-center">
+<h1>TENDER PARAKEET ($THND) — PROJECT LINGUA</h1>
+<div class="banner-subtitle-tag" data-translate data-es="LABORATORIO COMUNITARIO Y EDUCATIVO · ROBINHOOD CHAIN (ID: 4663)" data-en="COMMUNITY & EDUCATIONAL LAB · ROBINHOOD CHAIN (ID: 4663)">LABORATORIO COMUNITARIO Y EDUCATIVO · ROBINHOOD CHAIN (ID: 4663)</div>
+</div>
+<div class="banner-logo-container border-cyan">
+<img src="assets/lingua-capitan.png" alt="Logo Oficial Project Lingua" class="project-logo-hd">
+</div>
+</div>
 
-            <p class="manifesto-intro" data-translate 
-                data-en="We chose to use memecoin culture on a low-cost network (Robinhood Chain with bridged RH-ETH, ID: 4663) as a practical, safe educational sandbox. This is a place to learn how blockchain actually works without losing your savings to high gas fees or falling for scams." 
-                data-es="Decidimos usar la cultura memecoin en una red económica (Robinhood Chain con ETH-RH puenteado, ID: 4663) como un laboratorio práctico y seguro. Aquí vienes a aprender cómo funciona realmente la blockchain sin arriesgar tus ahorros en comisiones absurdas ni caer en engaños.">
-                We chose to use memecoin culture on a low-cost network (Robinhood Chain with bridged RH-ETH, ID: 4663) as a practical, safe educational sandbox. This is a place to learn how blockchain actually works without losing your savings to high gas fees or falling for scams.
-            </p>
+<nav class="main-sections-nav">
+<a href="index.html" class="section-nav-link active" data-translate data-es="🏠 Inicio" data-en="🏠 Home">🏠 Inicio</a>
+<a href="tesoro.html" class="section-nav-link" data-translate data-es="💎 El Tesoro" data-en="💎 The Treasure">💎 El Tesoro</a>
+<button type="button" class="section-nav-link construction" data-construction="La Taberna" data-translate data-es="🍺 La Taberna (En Construcción)" data-en="🍺 The Tavern (Under Construction)">🍺 La Taberna (En Construcción)</button>
+<a href="defensas.html" class="section-nav-link" data-translate data-es="🛡️ Defensas" data-en="🛡️ Defenses">🛡️ Defensas</a>
+<button type="button" class="section-nav-link construction" data-construction="Cartografía" data-translate data-es="🗺️ Cartografía (En Construcción)" data-en="🗺️ Cartography (Under Construction)">🗺️ Cartografía (En Construcción)</button>
+<button type="button" class="section-nav-link construction" data-construction="Minijuegos" data-translate data-es="🎮 Minijuegos (En Construcción)" data-en="🎮 Mini-Games (Under Construction)">🎮 Minijuegos (En Construcción)</button>
+</nav>
+</header>
 
-            <div class="tactics-grid">
-                <div class="tactic-item">
-                    <span data-translate data-en="📚 EDUCATION FROM REAL EXPERIENCE" data-es="📚 EDUCACIÓN DESDE LA EXPERIENCIA REAL">📚 EDUCATION FROM REAL EXPERIENCE</span>
-                    <p data-translate 
-                        data-en="We share our own mistakes, FOMO losses, and hard-earned lessons so you don't have to pay the price twice." 
-                        data-es="Compartimos nuestras propias caídas, pérdidas por FOMO y lecciones aprendidas para que tú no cometas los mismos errores.">
-                        We share our own mistakes, FOMO losses, and hard-earned lessons so you don't have to pay the price twice.
-                    </p>
-                </div>
-                <div class="tactic-item">
-                    <span data-translate data-en="🚫 ZERO CONFLICTS OF INTEREST" data-es="🚫 CERO CONFLICTOS DE INTERÉS">🚫 ZERO CONFLICTS OF INTEREST</span>
-                    <p data-translate 
-                        data-en="No hidden referral links, no paid trading signals, no VIP groups, and zero promises of overnight wealth." 
-                        data-es="No usamos enlaces de referido ocultos, no vendemos señales de trading, no tenemos grupos VIP ni hacemos promesas de ganancias rápidas.">
-                        No hidden referral links, no paid trading signals, no VIP groups, and zero promises of overnight wealth.
-                    </p>
-                </div>
-                <div class="tactic-item">
-                    <span data-translate data-en="🧪 LEARN BY DOING WITH PENNIES" data-es="🧪 APRENDE PRACTICANDO CON CENTAVOS">🧪 LEARN BY DOING WITH PENNIES</span>
-                    <p data-translate 
-                        data-en="Step-by-step guides on how to set up independent burner wallets, configure penny-gas RH-ETH networks, and verify smart contracts before risking your main funds." 
-                        data-es="Te enseñamos paso a paso a crear billeteras desechables (burner wallets) independientes, configurar redes con gas en ETH-RH de centavos y verificar contratos antes de mover tu capital.">
-                        Step-by-step guides on how to set up independent burner wallets, configure penny-gas RH-ETH networks, and verify smart contracts before risking your main funds.
-                    </p>
-                </div>
-                <div class="tactic-item">
-                    <span data-translate data-en="🌎 MULTILINGUAL COMMUNITY OF THE AMERICAS" data-es="🌎 COMUNIDAD MULTILENGUA DE AMÉRICA">🌎 MULTILINGUAL COMMUNITY OF THE AMERICAS</span>
-                    <p data-translate 
-                        data-en="An open space powered by American cultures and traditions, where nobody gets banned for asking beginner questions." 
-                        data-es="Un espacio abierto impulsado por las culturas y tradiciones americanas, donde nadie te bloquea por preguntar desde cero.">
-                        An open space powered by American cultures and traditions, where nobody gets banned for asking beginner questions.
-                    </p>
-                </div>
-            </div>
-        </section>
-        <!-- ==========================================================================
-             SECCIÓN 2: TÁCTICAS DE GUERRA CORPORATIVA (10 BALAS VS. 10 ESCUDOS)
-             ========================================================================== -->
-        <section class="pergamino-manifiesto-guerra">
-            <h3 class="tactics-title" data-translate 
-                data-en="⚔️ CORPORATE WAR TACTICS: 10 ENEMY CANNONBALLS VS. 10 DEFENSE SHIELDS" 
-                data-es="⚔️ TÁCTICAS DE GUERRA CORPORATIVA: 10 BALAS DE CAÑÓN VS. 10 ESCUDOS DE DEFENSA">
-                ⚔️ CORPORATE WAR TACTICS: 10 ENEMY CANNONBALLS VS. 10 DEFENSE SHIELDS
-            </h3>
+<main class="ocean-container">
 
-            <div class="duelo-balas-escudos">
-                <div class="columna-balas">
-                    <h4 data-translate data-en="💣 THE 10 ENEMY CANNONBALLS (HIGH-BUDGET TRAPS)" data-es="💣 LAS 10 BALAS DE CAÑÓN ENEMIGAS (TRAMPAS DE ALTO PRESUPUESTO)">💣 THE 10 ENEMY CANNONBALLS (HIGH-BUDGET TRAPS)</h4>
-                    <ul class="lista-tactica">
-                        <li data-translate data-en="<strong>1. The 20-Language & Paid Press Illusion:</strong> Projects launching on day one with broken translations in 20 languages and paid media banners to fake legitimacy." data-es="<strong>1. La Ilusión de los 20 Idiomas y Prensa Pagada:</strong> Proyectos que aparecen el día uno traducidos con errores a 20 idiomas y pagando banners en medios para fabricar falsa legitimidad."><strong>1. The 20-Language & Paid Press Illusion:</strong> Projects launching on day one with broken translations in 20 languages and paid media banners to fake legitimacy.</li>
-                        <li data-translate data-en="<strong>2. Fake Countdowns & Shifting Dates:</strong> Countdown timers ('last 2 hours!') that reset back to zero to maintain constant psychological pressure." data-es="<strong>2. Contadores Regresivos y Fechas que Siempre Cambian:</strong> Relojes de cuenta regresiva ('¡últimas 2 horas!') que se reinician al llegar a cero para mantener la presión psicológica."><strong>2. Fake Countdowns & Shifting Dates:</strong> Countdown timers ('last 2 hours!') that reset back to zero to maintain constant psychological pressure.</li>
-                        <li data-translate data-en="<strong>3. Exclusive Whitelists, Fake KYC & Imposter Founders:</strong> VIP spots dominated by insider wallets, bought devices or stolen biometrics used to bypass KYC checks, and fake 'owner' accounts running bogus giveaways to use everyday buyers as exit liquidity." data-es="<strong>3. Listas Blancas, Falso KYC y Promociones de Supuestos Dueños:</strong> Cupos VIP dominados por billeteras internas, compra de equipos o identidades para burlar verificaciones biométricas (KYC), y cuentas falsas de supuestos dueños lanzando promociones engañosas para usar al público general como liquidez de salida."><strong>3. Exclusive Whitelists, Fake KYC & Imposter Founders:</strong> VIP spots dominated by insider wallets, bought devices or stolen biometrics used to bypass KYC checks, and fake 'owner' accounts running bogus giveaways to use everyday buyers as exit liquidity.</li>
-                        <li data-translate data-en="<strong>4. Presale Bonuses (Pure Dilution):</strong> Offering '50% extra tokens' inflates circulating supply and crushes real value and liquidity the second the market opens." data-es="<strong>4. Bonos de Preventa (Dilución Pura):</strong> Ofrecer '50% extra de tokens' infla la oferta circulante y destruye el valor real y la liquidez apenas abre el mercado."><strong>4. Presale Bonuses (Pure Dilution):</strong> Offering '50% extra tokens' inflates circulating supply and crushes real value and liquidity the second the market opens.</li>
-                        <li data-translate data-en="<strong>5. Unrealistic APY (10% Stables / 60%+ Token):</strong> Unsustainable yields on private websites and infinite token printing that guarantees future sell pressure." data-es="<strong>5. APY Irreales (10% en Estables / 60%+ en su Token):</strong> Captación insostenible en webs privadas y emisión infinita que garantiza presión vendedora futura."><strong>5. Unrealistic APY (10% Stables / 60%+ Token):</strong> Unsustainable yields on private websites and infinite token printing that guarantees future sell pressure.</li>
-                        <li data-translate data-en="<strong>6. Inflated Buys & The Claim Gas Trap:</strong> Bots and whales pay $100 in gas to claim and dump thousands in second one, while the $20 buyer gets trapped unable to cover claim fees." data-es="<strong>6. Compras Infladas y la Trampa del Reclamo (Claim):</strong> Bots y ballenas pagan $100 de gas para reclamar y vender miles en el segundo uno, mientras el inversor de $20 queda atrapado sin poder cubrir el costo de reclamo."><strong>6. Inflated Buys & The Claim Gas Trap:</strong> Bots and whales pay $100 in gas to claim and dump thousands in second one, while the $20 buyer gets trapped unable to cover claim fees.</li>
-                        <li data-translate data-en="<strong>7. Fake 'Tier-1' Listings & Closed Websites:</strong> Misleading silhouettes of major exchanges only to list on their own closed website, avoiding open smart contracts so funds never leave their hands." data-es="<strong>7. Falsos Listados 'Tier-1' y Webs Propias:</strong> Siluetas engañosas de exchanges grandes para terminar listando en su propia web o sitios dudosos, evitando contratos abiertos para que el dinero nunca salga de sus manos."><strong>7. Fake 'Tier-1' Listings & Closed Websites:</strong> Misleading silhouettes of major exchanges only to list on their own closed website, avoiding open smart contracts so funds never leave their hands.</li>
-                        <li data-translate data-en="<strong>8. Paid Audits on the Token, Not the Vault:</strong> Auditing a basic ERC-20 template while leaving the presale, staking, or vault contract holding your money completely unaudited." data-es="<strong>8. Auditorías Pagadas al Token, No al Producto Real:</strong> Auditan la plantilla básica del ERC-20 pero dejan sin auditar el contrato de preventa, staking o bóveda donde está depositado tu dinero."><strong>8. Paid Audits on the Token, Not the Vault:</strong> Auditing a basic ERC-20 template while leaving the presale, staking, or vault contract holding your money completely unaudited.</li>
-                        <li data-translate data-en="<strong>9. Manual DEX Listing & Empty Pool (&lt; 60%):</strong> Creators who own the manual pool charge up to 1% fee on every trade while setting high prices with minimal liquidity." data-es="<strong>9. Listado Manual en DEX y Piscina Vacía (&lt; 60%):</strong> Creadores dueños del pool cobran hasta el 1% de comisión por cada compra o venta mientras fijan precios altos con liquidez mínima."><strong>9. Manual DEX Listing & Empty Pool (&lt; 60%):</strong> Creators who own the manual pool charge up to 1% fee on every trade while setting high prices with minimal liquidity.</li>
-                        <li data-translate data-en="<strong>10. Bot-Inflated Communities & Censorship:</strong> Groups with thousands of fake accounts shouting 'buy now!' that instantly ban anyone asking real questions about liquidity or code." data-es="<strong>10. Comunidades Infladas por Bots y Censura al que Pregunta:</strong> Grupos con miles de cuentas falsas gritando '¡compra ahora!' donde banean al instante a cualquiera que haga una pregunta real sobre liquidez o código."><strong>10. Bot-Inflated Communities & Censorship:</strong> Groups with thousands of fake accounts shouting '¡compra ahora!' donde banean al instante a cualquiera que haga una pregunta real sobre liquidez o código.</li>
-                    </ul>
-                </div>
-                <div class="columna-escudos">
-                    <h4 data-translate data-en="🛡️ THE 10 DEFENSE SHIELDS (CREW PROTECTION)" data-es="🛡️ LOS 10 ESCUDOS DE DEFENSA (PROTECCIÓN DE LA TRIPULACIÓN)">🛡️ THE 10 DEFENSE SHIELDS (CREW PROTECTION)</h4>
-                    <ul class="lista-tactica">
-                        <li data-translate data-en="<strong>1. The Sailor's Golden Rule:</strong> Use an independent burner wallet for every adventure on Robinhood Chain (ID: 4663) and never pay more in gas than the token is worth or pay fake 'fund rescue' fees." data-es="<strong>1. La Regla de Oro del Marinero:</strong> Usa una billetera nueva (burner wallet) independiente para cada aventura en Robinhood Chain (ID: 4663) y nunca pagues más en gas de lo que vale el token ni supuestos 'rescates' de fondos."><strong>1. The Sailor's Golden Rule:</strong> Use an independent burner wallet for every adventure on Robinhood Chain (ID: 4663) and never pay more in gas than the token is worth or pay fake 'fund rescue' fees.</li>
-                        <li data-translate data-en="<strong>2. Seed Phrase Shield:</strong> Never share your 12 recovery words or private keys with anyone." data-es="<strong>2. Escudo de Frase Semilla:</strong> Jamás compartas tus 12 palabras ni claves privadas con nadie."><strong>2. Seed Phrase Shield:</strong> Never share your 12 recovery words or private keys with anyone.</li>
-                        <li data-translate data-en="<strong>3. Non-Custodial Clarity:</strong> Your funds remain strictly under your direct control on the blockchain, never held by third-party websites." data-es="<strong>3. Claridad No Custodial:</strong> Tus fondos siempre bajo tu control directo en la blockchain, nunca retenidos en webs de terceros."><strong>3. Non-Custodial Clarity:</strong> Your funds remain strictly under your direct control on the blockchain, never held by third-party websites.</li>
-                        <li data-translate data-en="<strong>4. Anti-Phishing & Zero Fake KYC Edict:</strong> Enter strictly through verified official links; reject DMs, fake 'owner' giveaways, and never submit biometrics or KYC to anonymous projects." data-es="<strong>4. Edicto Anti-Phishing y Cero Falso KYC:</strong> Entra únicamente desde enlaces oficiales verificados; rechaza mensajes directos (DMs), promociones falsas de supuestos dueños y jamás entregues tus datos biométricos ni te prestes a KYC para proyectos anónimos."><strong>4. Anti-Phishing & Zero Fake KYC Edict:</strong> Enter strictly through verified official links; reject DMs, fake 'owner' giveaways, and never submit biometrics or KYC to anonymous projects.</li>
-                        <li data-translate data-en="<strong>5. The Patience Curve:</strong> Zero bots, zero paid marketing, and never invest money you need for daily living expenses." data-es="<strong>5. La Curva de la Paciencia:</strong> Cero bots, cero marketing pagado y nunca inviertas dinero que necesites para vivir."><strong>5. The Patience Curve:</strong> Zero bots, zero paid marketing, and never invest money you need for daily living expenses.</li>
-                        <li data-translate data-en="<strong>6. Self-Audit on the Contract:</strong> Verify in The Periscope (Blockscout) that the code is open-source and contract ownership is renounced." data-es="<strong>6. Auditoría Propia del Contrato:</strong> Verifica en El Periscopio (Blockscout) que el código sea abierto y que la propiedad esté renunciada."><strong>6. Self-Audit on the Contract:</strong> Verify in The Periscope (Blockscout) that the code is open-source and contract ownership is renounced.</li>
-                        <li data-translate data-en="<strong>7. The Penny Test:</strong> Always run a small round-trip test transaction with pennies of bridged RH-ETH (ID: 4663) before operating." data-es="<strong>7. La Prueba de los Centavos:</strong> Haz siempre un envío de prueba de ida y vuelta con centavos de ETH-RH (ID: 4663) antes de operar."><strong>7. The Penny Test:</strong> Always run a small round-trip test transaction with pennies of bridged RH-ETH (ID: 4663) before operating.</li>
-                        <li data-translate data-en="<strong>8. Permission Hygiene:</strong> Revoke old spending approvals and never interact with unknown tokens dropped 'for free' into your wallet." data-es="<strong>8. Higiene de Permisos:</strong> Revoca aprobaciones antiguas (Approvals) y jamás toques tokens desconocidos enviados 'gratis' a tu cartera."><strong>8. Permission Hygiene:</strong> Revoke old spending approvals and never interact with unknown tokens dropped 'for free' into your wallet.</li>
-                        <li data-translate data-en="<strong>9. Real Math Over Empty Promises:</strong> Check actual token supply and permanently locked liquidity before believing magic promises." data-es="<strong>9. Matemática Real sobre Promesas:</strong> Revisa suministro total y liquidez bloqueada real antes que promesas mágicas."><strong>9. Real Math Over Empty Promises:</strong> Check actual token supply and permanently locked liquidity before believing magic promises.</li>
-                        <li data-translate data-en="<strong>10. The Right to Ask:</strong> A healthy community answers technical questions; if they censor or ban you for asking, walk away." data-es="<strong>10. Derecho a Preguntar:</strong> Un espacio sano responde dudas técnicas; si te censuran por preguntar, huye."><strong>10. The Right to Ask:</strong> A healthy community answers technical questions; if they censor or ban you for asking, walk away.</li>
-                    </ul>
-                </div>
-            </div>
+<section class="parchment-section">
+<h2 class="section-heading-parchment" data-translate data-es="1. NUESTRA HISTORIA (¿POR QUÉ NACIÓ LINGUA?)" data-en="1. OUR STORY (WHY WAS LINGUA BORN?)">1. NUESTRA HISTORIA (¿POR QUÉ NACIÓ LINGUA?)</h2>
+<p class="section-lead-text" data-translate data-es="Desde el corazón de América, en un país de 5 estrellas rodeado por 2 mares y sin volcanes (<strong>Honduras</strong>), nace <strong>Tender Parakeet ($THND) — Project Lingua</strong>: un proyecto comunitario con enfoque educativo y práctico creado para ayudar a los nuevos usuarios cripto y a la gente entusiasta a cuidar su dinero al máximo." data-en="From the heart of the Americas, in a 5-star country bordered by 2 seas and with no volcanoes (<strong>Honduras</strong>), <strong>Tender Parakeet ($THND) — Project Lingua</strong> was born: a community-driven project with an educational, hands-on approach created to help newcomers and crypto enthusiasts protect their money to the fullest.">Desde el corazón de América, en un país de 5 estrellas rodeado por 2 mares y sin volcanes (<strong>Honduras</strong>), nace <strong>Tender Parakeet ($THND) — Project Lingua</strong>: un proyecto comunitario con enfoque educativo y práctico creado para ayudar a los nuevos usuarios cripto y a la gente entusiasta a cuidar su dinero al máximo.</p>
+<p class="section-lead-text" data-translate data-es="Nuestro propósito es que no te dejes llevar por el FOMO, las promesas falsas, las preventas eternas ni el marketing corporativo. Sabemos que todos buscamos ganancias, pero si nadie te guía, simplemente terminarás siendo la liquidez de alguien más; para evitar eso estamos nosotros y la comunidad." data-en="Our purpose is to keep you from falling for FOMO, false promises, endless presales, and corporate marketing hype. We know everyone looks for gains, yet without proper guidance you simply end up becoming someone else's exit liquidity; we and the community are here to prevent that.">Nuestro propósito es que no te dejes llevar por el FOMO, las promesas falsas, las preventas eternas ni el marketing corporativo. Sabemos que todos buscamos ganancias, pero si nadie te guía, simplemente terminarás siendo la liquidez de alguien más; para evitar eso estamos nosotros y la comunidad.</p>
+<p class="section-lead-text" data-translate data-es="Podríamos llenarte de señales, enlaces, referidos o grupos VIP, pero ese no es nuestro modelo. Sabemos que la información es importante, pero si no la pones en práctica no sirve de nada. Por eso nuestro enfoque es 100 % práctico: utilizaremos el token como una herramienta para mejorar nuestro conocimiento y aprender a usar la blockchain a nuestro favor. <strong>Porque en Lingua nadie se queda solo.</strong>" data-en="We could flood you with signals, referral links, or VIP groups, but that is not our model. Information matters, yet without hands-on practice it is useless. That is why our focus is 100% practical: we use the token as a learning tool to build real knowledge and use the blockchain in your favor. <strong>Because in Lingua nobody is left alone.</strong>">Podríamos llenarte de señales, enlaces, referidos o grupos VIP, pero ese no es nuestro modelo. Sabemos que la información es importante, pero si no la pones en práctica no sirve de nada. Por eso nuestro enfoque es 100 % práctico: utilizaremos el token como una herramienta para mejorar nuestro conocimiento y aprender a usar la blockchain a nuestro favor. <strong>Porque en Lingua nadie se queda solo.</strong></p>
+</section>
 
-            <div class="manifiesto-unico-box">
-                <h4 data-translate data-en="📜 OUR UNIQUE MANIFESTO (OFFICIAL SLOGAN)" data-es="📜 NUESTRO MANIFIESTO ÚNICO (ESLOGAN OFICIAL)">📜 OUR UNIQUE MANIFESTO (OFFICIAL SLOGAN)</h4>
-                <p data-translate 
-                    data-en='"We are a community-driven and educational project. We use memecoins as a tool and the cultures of the Americas as support to prevent scams, financial losses, and impulse buying (FOMO). We teach from real-life experience—never selling hype, trading signals, VIP groups, or referral links. Because we grow organically, we do not chase quick listings, passing fads, or false promises of 1000x returns. We want to move forward step by step alongside the community. Because every penny counts, and learning is priceless."' 
-                    data-es='"Somos un proyecto comunitario y educativo. Usamos las memecoins como herramienta y las culturas de América como apoyo para evitar estafas, pérdidas de dinero y compras por impulso (FOMO). Enseñamos desde nuestra experiencia real, nunca vendiendo humo, señales, grupos VIP ni enlaces de referido. Como crecemos de forma natural, no buscamos listados rápidos, modas pasajeras ni falsas promesas de multiplicar tu dinero por 1000. Queremos avanzar paso a paso junto a la comunidad. Porque cada centavo cuenta y aprender no tiene precio."'>
-                    "We are a community-driven and educational project. We use memecoins as a tool and the cultures of the Americas as support to prevent scams, financial losses, and impulse buying (FOMO). We teach from real-life experience—never selling hype, trading signals, VIP groups, or referral links. Because we grow organically, we do not chase quick listings, passing fads, or false promises of 1000x returns. We want to move forward step by step alongside the community. Because every penny counts, and learning is priceless."
-                </p>
-            </div>
-        </section>
-        <!-- ==========================================================================
-             SECCIÓN 3: LA RUTA DEL CONTRATO (4 PASOS ESTÁTICOS)
-             ========================================================================== -->
-        <section class="banner-continuo-incubadora">
-            <div class="incubadora-banner-header">
-                <h3 data-translate data-en="🧭 THE CONTRACT ROUTE (4 STATIC STEPS)" data-es="🧭 LA RUTA DEL CONTRATO (4 PASOS ESTÁTICOS)">🧭 THE CONTRACT ROUTE (4 STATIC STEPS)</h3>
-            </div>
-            <div class="unificado-incubadora-row">
-                <div class="fase-col">
-                    <div class="huevo-vector-icon">📍</div>
-                    <h4 data-translate data-en="STEP 1" data-es="PASO 1">STEP 1</h4>
-                    <h5 data-translate data-en="Birth on Pons Curve (Current)" data-es="Nacimiento en Pons (Actual)">Birth on Pons Curve (Current)</h5>
-                    <p data-translate 
-                        data-en="100% of the tokens live inside the automated smart contract on Pons Family (0x54BF...4020). No private presales and zero tokens reserved for the team." 
-                        data-es="El 100% de los tokens vive dentro del contrato automático en Pons Family (0x54BF...4020). Sin preventas privadas ni tokens guardados para el equipo.">
-                        100% of the tokens live inside the automated smart contract on Pons Family (0x54BF...4020). No private presales and zero tokens reserved for the team.
-                    </p>
-                </div>
-                <div class="fase-col">
-                    <div class="huevo-vector-icon">⚓</div>
-                    <h4 data-translate data-en="STEP 2" data-es="PASO 2">STEP 2</h4>
-                    <h5 data-translate data-en="Organic Building" data-es="Construcción Orgánica">Organic Building</h5>
-                    <p data-translate 
-                        data-en="The community grows step by step through real education, verifiable live directly on Pons with zero fake progress bars." 
-                        data-es="La comunidad crece paso a paso mediante educación real, verificable en vivo directamente en Pons sin barras de progreso falsas.">
-                        The community grows step by step through real education, verifiable live directly on Pons with zero fake progress bars.
-                    </p>
-                </div>
-                <div class="fase-col">
-                    <div class="huevo-vector-icon">🌊</div>
-                    <h4 data-translate data-en="STEP 3" data-es="PASO 3">STEP 3</h4>
-                    <h5 data-translate data-en="The 4.20 ETH Goal" data-es="Meta de los 4.20 ETH">The 4.20 ETH Goal</h5>
-                    <p data-translate 
-                        data-en="Upon reaching exactly 4.20 ETH through organic support, the smart contract automatically closes the curve with zero human intervention." 
-                        data-es="Al alcanzar exactamente los 4.20 ETH por apoyo natural, el contrato cierra la curva automáticamente sin intervención humana.">
-                        Upon reaching exactly 4.20 ETH through organic support, the smart contract automatically closes the curve with zero human intervention.
-                    </p>
-                </div>
-                <div class="fase-col">
-                    <div class="huevo-vector-icon">🦄</div>
-                    <h4 data-translate data-en="STEP 4" data-es="PASO 4">STEP 4</h4>
-                    <h5 data-translate data-en="Auto-Migration to Uniswap" data-es="Migración a Uniswap">Auto-Migration to Uniswap</h5>
-                    <p data-translate 
-                        data-en="The code deploys the entire liquidity pool directly to Free Port Uniswap and permanently burns the LP keys forever." 
-                        data-es="El código envía toda la liquidez directamente a Puerto Libre Uniswap y quema las llaves de acceso para siempre.">
-                        The code deploys the entire liquidity pool directly to Free Port Uniswap and permanently burns the LP keys forever.
-                    </p>
-                </div>
-            </div>
-        </section>
+<section class="parchment-section">
+<h2 class="section-heading-parchment" data-translate data-es="2. LOS 4 PILARES DEL LABORATORIO" data-en="2. THE 4 PILLARS OF THE LAB">2. LOS 4 PILARES DEL LABORATORIO</h2>
+<div class="grid-2-cols">
+<div class="pillar-card">
+<h4 data-translate data-es="Pilar 1 — Práctica en vivo y experiencia real (Sin patrocinadores)" data-en="Pillar 1 — Live Practice & Real Experience (Zero Sponsors)">Pilar 1 — Práctica en vivo y experiencia real (Sin patrocinadores)</h4> 
+<p data-translate data-es="Como notarás, somos personas reales: gente que cayó en preventas web, que a veces ganó por pura suerte y que se leyó todos los libros de las famosas velas japonesas. Por eso compartimos nuestra práctica diaria, aciertos y tropiezos reales únicamente a través de nuestro canal oficial en Binance Square (La Clínica) (y próximamente en Farcaster — El Boticario). Así mantenemos esta página web limpia para que sea un lugar donde realmente aprendes paso a paso, y no un sitio saturado donde te aburres, lees de pasada y te vas. Recuerda verificar siempre que entras por los enlaces oficiales: aquí no tenemos patrocinadores ni jefes externos." data-en="As you will notice, we are real people: folks who fell for web presales, occasionally won out of sheer luck, and read every book on Japanese candlesticks. That is why we share our daily practice, wins, and real stumbles solely through our official Binance Square channel (The Clinic) (and soon on Farcaster — The Apothecary). This keeps our website clean so you truly learn step by step. Always verify you enter via official links: we have zero sponsors and zero external bosses.">Como notarás, somos personas reales: gente que cayó en preventas web, que a veces ganó por pura suerte y que se leyó todos los libros de las famosas velas japonesas. Por eso compartimos nuestra práctica diaria, aciertos y tropiezos reales únicamente a través de nuestro canal oficial en Binance Square (La Clínica) (y próximamente en Farcaster — El Boticario). Así mantenemos esta página web limpia para que sea un lugar donde realmente aprendes paso a paso, y no un sitio saturado donde te aburres, lees de pasada y te vas. Recuerda verificar siempre que entras por los enlaces oficiales: aquí no tenemos patrocinadores ni jefes externos.</p>
+</div>
+<div class="pillar-card">
+<h4 data-translate data-es="Pilar 2 — Evitamos los tecnicismos y simplificamos paso a paso" data-en="Pillar 2 — Avoiding Jargon & Simplifying Step by Step">Pilar 2 — Evitamos los tecnicismos y simplificamos paso a paso</h4>
+<p data-translate data-es="Sabemos que cripto es muy difícil y que la mejor información suele estar en inglés. También sabemos que muchos acá están empezando desde cero y ni siquiera saben encender una computadora; por eso —y porque todos empezamos así— te ayudaremos y esperamos tu apoyo en comunidad para simplificar todo y demostrar paso a paso cómo funciona cada herramienta. Pueden existir cientos de herramientas en el mercado, pero si no sabes usar ni una sola, ¿de qué te sirve saberte los nombres?" data-en="We know crypto is hard and the best resources are often in English. We also know many people here are starting from scratch and barely know how to turn on a computer; because we all started there too, we help you and count on community support to simplify everything and show step by step how each tool works. Hundreds of tools may exist, but if you cannot use even one, what good is memorizing their names?">Sabemos que cripto es muy difícil y que la mejor información suele estar en inglés. También sabemos que muchos acá están empezando desde cero y ni siquiera saben encender una computadora; por eso —y porque todos empezamos así— te ayudaremos y esperamos tu apoyo en comunidad para simplificar todo y demostrar paso a paso cómo funciona cada herramienta. Pueden existir cientos de herramientas en el mercado, pero si no sabes usar ni una sola, ¿de qué te sirve saberte los nombres?</p>
+</div>
+<div class="pillar-card">
+<h4 data-translate data-es="Pilar 3 — Cero patrocinios, cero jefes y 100 % autocustodia" data-en="Pillar 3 — Zero Sponsors, Zero Bosses & 100% Self-Custody">Pilar 3 — Cero patrocinios, cero jefes y 100 % autocustodia</h4>
+<p data-translate data-es="¿Por qué evitamos los patrocinios? Sencillo: si tenemos jefes externos, debemos seguir sus órdenes aunque nuestras ideas o nuestros usuarios pidan otra cosa. Preferimos un modelo transparente de comisión donde nuestro trabajo es recompensado de forma orgánica con tu colaboración. Aclaramos desde el primer momento que no vendemos cursos, señales, enlaces de referidos, grupos VIP ni listas blancas. Nunca tenemos el control de tus tokens ni de tus fondos: tu billetera es solo tuya. Jamás nos comunicaremos contigo por privado ni te pediremos contraseñas, frases semilla o que instales billeteras creadas por nuestro equipo. Nunca entregues tus claves." data-en="Why avoid sponsors? Simple: having external bosses means following their orders even when our community needs something else. We prefer a transparent fee model where our work is rewarded organically. We state clearly from day one: we sell zero courses, signals, referral links, VIP groups, or whitelists. We never control your tokens or funds—your wallet belongs strictly to you. We will never DM you first or ask for passwords, seed phrases, or custom wallets built by our team. Never hand over your keys.">¿Por qué evitamos los patrocinios? Sencillo: si tenemos jefes externos, debemos seguir sus órdenes aunque nuestras ideas o nuestros usuarios pidan otra cosa. Preferimos un modelo transparente de comisión donde nuestro trabajo es recompensado de forma orgánica con tu colaboración. Aclaramos desde el primer momento que no vendemos cursos, señales, enlaces de referidos, grupos VIP ni listas blancas. Nunca tenemos el control de tus tokens ni de tus fondos: tu billetera es solo tuya. Jamás nos comunicaremos contigo por privado ni te pediremos contraseñas, frases semilla o que instales billeteras creadas por nuestro equipo. Nunca entregues tus claves.</p>
+</div>
+<div class="pillar-card">
+<h4 data-translate data-es="Pilar 4 — Aprender practicando con una memecoin en una red de centavos" data-en="Pillar 4 — Learning by Practicing With a Memecoin on a Penny-Gas Network">Pilar 4 — Aprender practicando con una memecoin en una red de centavos</h4>
+<p data-translate data-es="No hay mejor aprendizaje que la práctica. ¿Por qué usar una memecoin? Fácil: es la forma más práctica, cercana y sencilla de llegar a las personas sin parecer una empresa financiera ni prometer rendimientos. Y ¿por qué elegir Robinhood Chain? Sencillo: al ser una red nueva, rápida y auditada con comisiones de apenas unos centavos, podemos crecer de forma orgánica dentro de un ecosistema que realmente nos ayuda a mejorar. En pocas palabras: si las herramientas oficiales ya existen y funcionan, ¿para qué inventar otra inferior? El conocimiento es poder." data-en="There is no better teacher than practice. Why use a memecoin? Because it is the most approachable, practical way to reach people without posing as a financial firm or promising returns. And why choose Robinhood Chain? Because as a fast, audited network with penny gas fees, we can grow organically inside an ecosystem that truly helps us improve. When official tools already exist and work, why build an inferior clone? Knowledge is power.">No hay mejor aprendizaje que la práctica. ¿Por qué usar una memecoin? Fácil: es la forma más práctica, cercana y sencilla de llegar a las personas sin parecer una empresa financiera ni prometer rendimientos. Y ¿por qué elegir Robinhood Chain? Sencillo: al ser una red nueva, rápida y auditada con comisiones de apenas unos centavos, podemos crecer de forma orgánica dentro de un ecosistema que realmente nos ayuda a mejorar. En pocas palabras: si las herramientas oficiales ya existen y funcionan, ¿para qué inventar otra inferior? El conocimiento es poder.</p>
+</div>
+</div>
+</section>
 
-        <!-- ==========================================================================
-             SECCIÓN 4: LEYENDAS CRIPTO (CASOS DE ESTUDIO)
-             ========================================================================== -->
-        <section class="tablon-anuncios-wanted-container">
-            <div class="tablon-header-title">
-                <h3 data-translate data-en="📚 CRYPTO LEGENDS: CASE STUDIES" data-es="📚 LEYENDAS CRIPTO: CASOS DE ESTUDIO">📚 CRYPTO LEGENDS: CASE STUDIES</h3>
-            </div>
-            <div class="banner-continuo-wanted">
-                <div class="wanted-poster">
-                    <div class="wanted-stamp-top" data-translate data-en="L1 GAS IMPACT" data-es="IMPACTO DEL GAS L1">L1 GAS IMPACT</div>
-                    <div class="wanted-image-frame">
-                        <img src="assets/pepe-retrato.png" alt="Pepe Case Study" class="enemy-avatar-real">
-                    </div>
-                    <h4>🐸 PEPE</h4>
-                    <div class="blockchain-network-badge eth-network">CHAIN: ETHEREUM MAINNET 🌐</div>
-                    <p class="enemy-criminal-record" data-translate 
-                        data-en="Teaches the power of meme culture, while exposing how congestion and high gas fees price out everyday users." 
-                        data-es="Enseña el poder de la cultura meme, pero expone cómo la congestión y las tarifas altas de gas dejan fuera al usuario común.">
-                        Teaches the power of meme culture, while exposing how congestion and high gas fees price out everyday users.
-                    </p>
-                </div>
+<section class="parchment-section">
+<h2 class="section-heading-parchment" data-translate data-es="3. FICHA TÉCNICA DE VERIFICACIÓN" data-en="3. TECHNICAL VERIFICATION SHEET">3. FICHA TÉCNICA DE VERIFICACIÓN</h2>
 
-                <div class="wanted-poster">
-                    <div class="wanted-stamp-top" data-translate data-en="NARRATIVE POWER" data-es="PODER DE LA NARRATIVA">NARRATIVE POWER</div>
-                    <div class="wanted-image-frame">
-                        <img src="assets/doge-retrato.png" alt="Dogecoin Case Study" class="enemy-avatar-real">
-                    </div>
-                    <h4>🪙 DOGECOIN</h4>
-                    <div class="blockchain-network-badge doge-network" data-translate data-en="CHAIN: NATIVE (LITECOIN FORK) 🪙" data-es="RED: PROPIA (FORK DE LITECOIN) 🪙">CHAIN: NATIVE (LITECOIN FORK) 🪙</div>
-                    <p class="enemy-criminal-record" data-translate 
-                        data-en="The pioneer born as satire from a Litecoin fork. Shows how narrative moves markets, though with heavy reliance on media figures." 
-                        data-es="El pionero nacido como sátira a partir de un fork de Litecoin. Muestra cómo la narrativa mueve mercados, aunque con alta dependencia de figuras mediáticas.">
-                        The pioneer born as satire from a Litecoin fork. Shows how narrative moves markets, though with heavy reliance on media figures.
-                    </p>
-                </div>
+<div class="tech-spec-block">
+Identidad Oficial del Proyecto (Anti-Copias)</h4>
+<ul class="spec-list">
+<li data-translate data-es="<strong>Nombre Oficial del Token:</strong> Tender Parakeet (Mascota oficial: Perico Verde)" data-en="<strong>Official Token Name:</strong> Tender Parakeet (Official Mascot: Green Parakeet)"><strong>Nombre Oficial del Token:</strong> Tender Parakeet (Mascota oficial: Perico Verde)</li>
+<li data-translate data-es="<strong>Símbolo (Ticker):</strong> $THND" data-en="<strong>Symbol (Ticker):</strong> $THND"><strong>Símbolo (Ticker):</strong> $THND</li>
+<li data-translate data-es="<strong>Proyecto / Comunidad:</strong> Project Lingua (Creador verificable en Pons: Lingua / alias inicial de despliegue: SolidOchreZebra)" data-en="<strong>Project / Community:</strong> Project Lingua (Verifiable creator on Pons: Lingua / initial deployment alias: SolidOchreZebra)"><strong>Proyecto / Comunidad:</strong> Project Lingua (Creador verificable en Pons: Lingua / alias inicial de despliegue: SolidOchreZebra)</li>
+<li data-translate data-es="<strong>Canal Social Oficial Activo:</strong> Binance Square (@LinguaMemeCoin)" data-en="<strong>Active Official Social Channel:</strong> Binance Square (@LinguaMemeCoin)"><strong>Canal Social Oficial Activo:</strong> Binance Square (@LinguaMemeCoin)</li>
+<li data-translate data-es="<strong>Fecha de Nacimiento:</strong> 17 de septiembre de 2026 — 6:15 AM UTC" data-en="<strong>Birth Date:</strong> September 17, 2026 — 6:15 AM UTC"><strong>Fecha de Nacimiento:</strong> 17 de septiembre de 2026 — 6:15 AM UTC</li>
+</ul>
+</div>
 
-                <div class="wanted-poster">
-                    <div class="wanted-stamp-top" data-translate data-en="CROSS-LAYER LIQUIDITY" data-es="LIQUIDEZ ENTRE CAPAS">CROSS-LAYER LIQUIDITY</div>
-                    <div class="wanted-image-frame">
-                        <img src="assets/pengu-retrato.png" alt="Pengu Case Study" class="enemy-avatar-real">
-                    </div>
-                    <h4>🧊 PENGU</h4>
-                    <div class="blockchain-network-badge abstract-network">CHAIN: SOLANA / ETH L2 🧊</div>
-                    <p class="enemy-criminal-record" data-translate 
-                        data-en="An example of hybrid ecosystems, reminding us of the importance of tracking real liquidity across layers." 
-                        data-es="Ejemplo de ecosistemas híbridos, recordando la importancia de vigilar la liquidez real entre capas.">
-                        An example of hybrid ecosystems, reminding us of the importance of tracking real liquidity across layers.
-                    </p>
-                </div>
+<div class="tech-spec-block">
+<h4 data-translate data-es="Bloque 1: Conexión a la Red Oficial" data-en="Block 1: Official Network Connection">Bloque 1: Conexión a la Red Oficial</h4>
+<ul class="spec-list">
+<li data-translate data-es="<strong>Nombre de Red:</strong> Robinhood Chain (Layer 2 EVM)" data-en="<strong>Network Name:</strong> Robinhood Chain (Layer 2 EVM)"><strong>Nombre de Red:</strong> Robinhood Chain (Layer 2 EVM)</li> 
+<li data-translate data-es="<strong>Chain ID:</strong> 4663" data-en="<strong>Chain ID:</strong> 4663"><strong>Chain ID:</strong> 4663</li>
+<li data-translate data-es="<strong>Moneda Nativa / Gas:</strong> ETH puenteado (RH-ETH)" data-en="<strong>Native Coin / Gas:</strong> Bridged ETH (RH-ETH)"><strong>Moneda Nativa / Gas:</strong> ETH puenteado (RH-ETH)</li>
+<li>
+<strong data-translate data-es="URL de RPC Oficial:" data-en="Official RPC URL:">URL de RPC Oficial:</strong>
+<div class="address-copy-row">
+<span class="full-address-code">https://robinhood.com</span>
+<button type="button" class="copy-action-btn" data-copy="https://robinhood.com" data-translate data-es="📋 Copiar RPC" data-en="📋 Copy RPC">📋 Copiar RPC</button>
+</div>
+</li>
+<li>
+<strong data-translate data-es="Exploradores Oficiales:" data-en="Official Explorers:">Exploradores Oficiales:</strong>
+<div class="explorer-inline-links">
+<a href="https://blockscout.com" target="_blank" rel="noopener noreferrer" class="explorer-mini-link">https://blockscout.com ↗</a>
+<a href="https://etherscan.io" target="_blank" rel="noopener noreferrer" class="explorer-mini-link">https://etherscan.io ↗</a>
+</div>
+</li>
+</ul>
+</div>
 
-                <div class="wanted-poster">
-                    <div class="wanted-stamp-top" data-translate data-en="LOW-COST ACCESS" data-es="ACCESO A BAJO COSTO">LOW-COST ACCESS</div>
-                    <div class="wanted-image-frame">
-                        <img src="assets/niulai-retrato.png" alt="Niu Lai Case Study" class="enemy-avatar-real">
-                    </div>
-                    <h4>🐉 NIU LAI</h4>
-                    <div class="blockchain-network-badge bsc-network">CHAIN: BNB SMART CHAIN 🐉</div>
-                    <p class="enemy-criminal-record" data-translate 
-                        data-en="Demonstrates how low-cost networks drive adoption in emerging markets." 
-                        data-es="Muestra cómo las redes de bajo costo impulsan la adopción en mercados emergentes.">
-                        Demonstrates how low-cost networks drive adoption in emerging markets.
-                    </p>
-                </div>
-            </div>
-        </section>
-        <!-- ==========================================================================
-             SECCIÓN 5: LOS 3 PUERTOS DE ALTA MAR + BITÁCORA DE APRENDIZAJE
-             ========================================================================== -->
-        <section class="banner-continuo-tres-puertos">
-            <div class="tokenomics-banner-header">
-                <h3 data-translate data-en="⚓ THE 3 PORTS OF THE HIGH SEAS" data-es="⚓ LOS 3 PUERTOS DE ALTA MAR">⚓ THE 3 PORTS OF THE HIGH SEAS</h3>
-            </div>
-            <div class="unificado-puertos-row">
-                <div class="puerto-col">
-                    <h4 data-translate data-en="⚓ PORT I" data-es="⚓ PUERTO I">⚓ PORT I</h4>
-                    <h5 data-translate data-en="1,000,000,000 $THND (Renounced & Fixed)" data-es="1,000,000,000 $THND (Renunciado y Fijo)">1,000,000,000 $THND (Renounced & Fixed)</h5>
-                    <p class="txt-desc" data-translate 
-                        data-en="Exactly one billion tokens exist, sent 100% directly into the Pons bonding curve. All contract functions are permanently renounced: nobody can mint more coins, rename the token, or alter its rules. Zero pre-mines, zero hidden creator tokens, and zero whitelists." 
-                        data-es="Existen exactamente mil millones de tokens enviados al 100% directo a la curva de Pons. Todas las funciones del contrato están renunciadas para siempre: nadie puede crear más monedas, cambiar el nombre del token ni alterar sus reglas. Cero minado previo, cero tokens ocultos para el creador y cero listas blancas.">
-                        Exactly one billion tokens exist, sent 100% directly into the Pons bonding curve. All contract functions are permanently renounced: nobody can mint more coins, rename the token, or alter its rules. Zero pre-mines, zero hidden creator tokens, and zero whitelists.
-                    </p>
-                </div>
+<div class="tech-spec-block">
+<h4 data-translate data-es="Bloque 2: Direcciones Verificables en Cadena" data-en="Bloque 2: Verifiable On-Chain Addresses">Bloque 2: Direcciones Verificables en Cadena</h4>
+<ul class="spec-list">
+<li>
+<strong data-translate data-es="Contrato Token ($THND):" data-en="Token Contract ($THND):">Contrato Token ($THND):</strong>
+<div class="address-copy-row">
+<span class="full-address-code">0x54BF9EcF6b09E86DE19688E636a0368cc8844020</span>
+<button type="button" class="copy-action-btn" data-copy="0x54BF9EcF6b09E86DE19688E636a0368cc8844020" data-translate data-es="📋 Copiar" data-en="📋 Copy">📋 Copiar</button>
+</div>
+<div class="explorer-inline-links">
+<a href="https://blockscout.com" target="_blank" rel="noopener noreferrer" class="explorer-mini-link" data-translate data-es="Auditar en Blockscout ↗" data-en="Audit on Blockscout ↗">Auditar en Blockscout ↗</a>
+<a href="https://etherscan.io" target="_blank" rel="noopener noreferrer" class="explorer-mini-link" data-translate data-es="Auditar en RobinScan ↗" data-en="Audit on RobinScan ↗">Auditar en RobinScan ↗</a>
+</div>
+</li>
+<li>
+<strong data-translate data-es="Contrato Curva en Pons:" data-en="Pons Curve Contract:">Contrato Curva en Pons:</strong>
+<div class="address-copy-row">
+<span class="full-address-code">0x16c8fecc95df7763cea648a40aa94e503e26b2d8</span>
+<button type="button" class="copy-action-btn" data-copy="0x16c8fecc95df7763cea648a40aa94e503e26b2d8" data-translate data-es="📋 Copiar" data-en="📋 Copy">📋 Copiar</button>
+</div>
+<div class="explorer-inline-links">
+<a href="https://blockscout.com" target="_blank" rel="noopener noreferrer" class="explorer-mini-link" data-translate data-es="Ver Curva en Blockscout ↗" data-en="View Curve on Blockscout ↗">Ver Curva en Blockscout ↗</a>
+<a href="https://etherscan.io" target="_blank" rel="noopener noreferrer" class="explorer-mini-link" data-translate data-es="Ver Curva en RobinScan ↗" data-en="View Curve on RobinScan ↗">Ver Curva en RobinScan ↗</a>
+</div>
+</li>
+<li>
+<strong data-translate data-es="Propietario (Owner — Propiedad Renunciada):" data-en="Owner (Ownership Renounced):">Propietario (Owner — Propiedad Renunciada):</strong>
+<div class="address-copy-row">
+<span class="full-address-code">0x0000000000000000000000000000000000000000</span>
+<button type="button" class="copy-action-btn" data-copy="0x0000000000000000000000000000000000000000" data-translate data-es="📋 Copiar" data-en="📋 Copy">📋 Copiar</button>
+</div>
+</li>
+<li>
+<strong data-translate data-es="Dirección de Quema (Burn Address):" data-en="Burn Address:">Dirección de Quema (Burn Address):</strong>
+<div class="address-copy-row">
+<span class="full-address-code">0x000000000000000000000000000000000000dEaD</span>
+<button type="button" class="copy-action-btn" data-copy="0x000000000000000000000000000000000000dEaD" data-translate data-es="📋 Copiar" data-en="📋 Copy">📋 Copiar</button>
+</div>
+</li>
+<li>
+<strong data-translate data-es="Curva Oficial en Pons Family:" data-en="Official Curve on Pons Family:">Curva Oficial en Pons Family:</strong>
+<div class="explorer-inline-links">
+<a href="https://ponsfamily.com" target="_blank" rel="noopener noreferrer" class="explorer-mini-link">https://ponsfamily.com ↗</a>
+</div>
+</li>
+</ul>
+</div>
 
-                <div class="puerto-col">
-                    <h4 data-translate data-en="⚖️ PORT II" data-es="⚖️ PUERTO II">⚖️ PORT II</h4>
-                    <h5 data-translate data-en="3% Creator Fee in ETH (Zero Transfer Tax)" data-es="Comisión de Creador 3% en ETH (0% Impuesto)">3% Creator Fee in ETH (Zero Transfer Tax)</h5>
-                    <p class="txt-desc" data-translate 
-                        data-en="The token has a 0% transfer tax when moved between wallets (a clean contract compatible with any exchange). A fixed 3% Creator Fee applies on swaps in Pons, accumulating in ETH (without dumping project tokens). This fund sustains our operational and educational work, and we allocate at least 50% to buy back and burn tokens at community milestones (as gratitude for support, never a payment promise or guaranteed return)." 
-                        data-es="El token tiene 0% de impuesto al moverlo entre billeteras (contrato limpio compatible con cualquier exchange). Existe una comisión fija del 3% por intercambio (Creator Fee) en la curva de Pons que se acumula en ETH (no vende tokens del proyecto). Este fondo sostiene nuestro trabajo operativo y educativo, y destinamos al menos el 50% a recomprar y quemar tokens por hitos comunitarios (como gratitud por el apoyo, sin ser promesa de pago ni ganancia garantizada).">
-                        The token has a 0% transfer tax when moved between wallets (a clean contract compatible with any exchange). A fixed 3% Creator Fee applies on swaps in Pons, accumulating in ETH (without dumping project tokens). This fund sustains our operational and educational work, and we allocate at least 50% to buy back and burn tokens at community milestones (as gratitude for support, never a payment promise or guaranteed return).
-                    </p>
-                </div>
+<div class="tech-spec-block">
+<h4 data-translate data-es="Bloque 3: Reglas Vitales del Contrato (Auditoría Rápida)" data-en="Block 3: Vital Contract Rules (Quick Audit)">Bloque 3: Reglas Vitales del Contrato (Auditoría Rápida)</h4>
+<ul class="spec-list">
+<li data-translate data-es="<strong>Estándar y Decimales:</strong> ERC-20 estándar | 18 decimales." data-en="<strong>Standard & Decimals:</strong> Standard ERC-20 | 18 decimals."><strong>Estándar y Decimales:</strong> ERC-20 estándar | 18 decimales.</li>
+<li data-translate data-es="<strong>Suministro Total:</strong> 1,000,000,000 $THND (Fijo — Sin función Mint para crear más monedas)." data-en="<strong>Total Supply:</strong> 1,000,000,000 $THND (Fixed — No Mint function to create more coins)."><strong>Suministro Total:</strong> 1,000,000,000 $THND (Fijo — Sin función Mint para crear más monedas).</li>
+<li data-translate data-es="<strong>Distribución Inicial:</strong> 100 % libre en curva | 0 % Equipo | 0 % Preventa | 0 % Vesting." data-en="<strong>Initial Distribution:</strong> 100% free on curve | 0% Team | 0% Presale | 0% Vesting."><strong>Distribución Inicial:</strong> 100 % libre en curva | 0 % Equipo | 0 % Preventa | 0 % Vesting.</li>
+<li data-translate data-es="<strong>Permisos de Control:</strong> Sin Blacklist (no congela billeteras) | Sin Pause (no detiene ventas) | Inmutable (no es Proxy actualizable)." data-en="<strong>Control Permissions:</strong> No Blacklist (cannot freeze wallets) | No Pause (cannot halt sales) | Immutable (not an upgradeable Proxy)."><strong>Permisos de Control:</strong> Sin Blacklist (no congela billeteras) | Sin Pause (no detiene ventas) | Inmutable (no es Proxy actualizable).</li>
+<li data-translate data-es="<strong>Impuesto de Transferencia:</strong> 0 % entre billeteras (contrato limpio 100 % compatible para listarse en cualquier exchange CEX o DEX)." data-en="<strong>Transfer Tax:</strong> 0% between wallets (clean contract 100% compatible for listing on any CEX or DEX)."><strong>Impuesto de Transferencia:</strong> 0 % entre billeteras (contrato limpio 100 % compatible para listarse en cualquier exchange CEX o DEX).</li>
+<li data-translate data-es="<strong>Slippage Manual en Pons:</strong> 4 % sugerido para operar en la curva." data-en="<strong>Manual Slippage on Pons:</strong> 4% suggested to trade on the curve."><strong>Slippage Manual en Pons:</strong> 4 % sugerido para operar en la curva.</li>
+<li data-translate data-es="<strong>Graduación Automática:</strong> Al reunir 4.20 ETH migra solo a Uniswap y quema las llaves de liquidez (LP Burned) de por vida." data-en="<strong>Automatic Graduation:</strong> Upon reaching 4.20 ETH it migrates automatically to Uniswap and burns the liquidity keys (LP Burned) for life."><strong>Graduación Automática:</strong> Al reunir 4.20 ETH migra solo a Uniswap y quema las llaves de liquidez (LP Burned) de por vida.</li>
+<li data-translate data-es="<strong>Financiamiento del Equipo:</strong> La comisión fija del 3 % en ETH dentro de Pons constituye El Fondo Secreto del Capitán, única fuente de ingreso con la que se financia el equipo y el laboratorio." data-en="<strong>Team Funding:</strong> The fixed 3% ETH fee on Pons forms The Captain's Secret Fund, the sole revenue source funding the team and the lab."><strong>Financiamiento del Equipo:</strong> La comisión fija del 3 % en ETH dentro de Pons constituye El Fondo Secreto del Capitán, única fuente de ingreso con la que se financia el equipo y el laboratorio.</li>
+<li data-translate data-es="<strong>Uso Voluntario y Cero Incentivos Económicos:</strong> El uso de $THND es 100 % voluntario y cualquier apoyo o donación es un gesto de agradecimiento. El equipo no está obligado a retribuir, dar prioridad ni ofrecer incentivos económicos que sugieran captación de valor o rentabilidad, ya que eso desvirtúa su función educativa; cualquier variación de precio refleja únicamente el apoyo orgánico de la comunidad al proyecto." data-en="<strong>Voluntary Use & Zero Financial Incentives:</strong> Using $THND is 100% voluntary and any support or donation is a gesture of gratitude. The team is under no obligation to repay, prioritize, or offer financial incentives suggesting value capture or yield, as that undermines its educational purpose; any price movement reflects solely organic community support."><strong>Uso Voluntario y Cero Incentivos Económicos:</strong> El uso de $THND es 100 % voluntario y cualquier apoyo o donación es un gesto de agradecimiento. El equipo no está obligado a retribuir, dar prioridad ni ofrecer incentivos económicos que sugieran captación de valor o rentabilidad, ya que eso desvirtúa su función educativa; cualquier variación de precio refleja únicamente el apoyo orgánico de la comunidad al proyecto.</li>
+</ul>
+</div>
+</section> 
+<section class="parchment-section">
+<h2 class="section-heading-parchment" data-translate data-es="4. LA RUTA DEL CONTRATO (4 PASOS)" data-en="4. THE CONTRACT ROUTE (4 STEPS)">4. LA RUTA DEL CONTRATO (4 PASOS)</h2>
 
-                <div class="puerto-col">
-                    <h4 data-translate data-en="🧭 PORT III" data-es="🧭 PUERTO III">🧭 PORT III</h4>
-                    <h5 data-translate data-en="Real Utility: Empirical Knowledge" data-es="Utilidad Real: Conocimiento Empírico">Real Utility: Empirical Knowledge</h5>
-                    <p class="txt-desc" data-translate 
-                        data-en="We do not force the curve to fill 100%, nor do we promise magic profits, fake roadmaps, or miracle utilities. Our sole mission is to teach, and our highest utility is empirical knowledge. No candlestick hype, empty technical analysis, or stale news commented on 'after everything already happened.' We use this low-cost network as an open workshop—and perhaps, with time and genuine community support, become the unofficial mascot of Robinhood Chain (with zero corporate affiliation)." 
-                        data-es="No buscamos llenar la curva al 100% a la fuerza, ni prometemos ganancias mágicas, rutas falsas o utilidades milagrosas. Nuestra única meta es enseñar y nuestra máxima utilidad es el conocimiento empírico. Nada de velas japonesas, análisis técnicos vacíos ni noticias comentadas 'cuando todo ya pasó'. Usamos esta red económica como taller abierto —y quizás, con el tiempo y el apoyo real de la gente, convertirnos en la mascota no oficial de Robinhood Chain (sin ningún vínculo corporativo).">
-                        We do not force the curve to fill 100%, nor do we promise magic profits, fake roadmaps, or miracle utilities. Our sole mission is to teach, and our highest utility is empirical knowledge. No candlestick hype, empty technical analysis, or stale news commented on 'after everything already happened.' We use this low-cost network as an open workshop—and perhaps, with time and genuine community support, become the unofficial mascot of Robinhood Chain (with zero corporate affiliation).
-                    </p>
-                </div>
-            </div>
+<div class="accordion-stack">
+<div class="accordion-card open">
+<div class="accordion-header">
+<div class="accordion-header-left" data-translate data-es="Paso 1 — ¿Qué fue primero: el huevo o el ave? (Actual)" data-en="Step 1 — Which Came First: The Egg or the Bird? (Current)">Paso 1 — ¿Qué fue primero: el huevo o el ave? (Actual)</div>
+<span class="accordion-chevron">▼</span>
+</div>
+<div class="accordion-body" style="max-height: 500px;">
+<div class="accordion-content-inner" data-translate data-es="Nacemos el 17 de septiembre de 2026 en Pons Family con una meta clara: enseñar mediante la práctica y la ayuda comunitaria cómo utilizar correctamente la blockchain y sus herramientas. Al ser un proyecto comunitario, arrancamos sin ninguna ayuda económica, apoyándonos directamente en la infraestructura que brinda Pons Family. Aunque nos hubiese gustado implementar medidas técnicas más estrictas desde el primer día, por obvias razones de presupuesto tuvimos que adaptarnos a las reglas estándar de la plataforma. Por eso te sugerimos no malgastar tus fondos: vamos paso a paso, porque queremos crear algo duradero y que realmente sirva. Úsalo adecuadamente." data-en="We were born on September 17, 2026 on Pons Family with a clear goal: teaching through hands-on practice and community support how to properly use blockchain and its tools. As a community project, we started with zero financial backing, relying directly on Pons Family's infrastructure. Although we would have loved to implement stricter technical measures from day one, budget realities meant adapting to the platform's standard rules. That is why we urge you not to waste funds: we move step by step to build something lasting and truly useful. Use it wisely.">Nacemos el 17 de septiembre de 2026 en Pons Family con una meta clara: enseñar mediante la práctica y la ayuda comunitaria cómo utilizar correctamente la blockchain y sus herramientas. Al ser un proyecto comunitario, arrancamos sin ninguna ayuda económica, apoyándonos directamente en la infraestructura que brinda Pons Family. Aunque nos hubiese gustado implementar medidas técnicas más estrictas desde el primer día, por obvias razones de presupuesto tuvimos que adaptarnos a las reglas estándar de la plataforma. Por eso te sugerimos no malgastar tus fondos: vamos paso a paso, porque queremos crear algo duradero y que realmente sirva. Úsalo adecuadamente.</div>
+</div>
+</div>
 
-            <div class="bitacora-transparencia-box">
-                <h4 data-translate data-en="📜 LEARNING LOG (TRANSPARENCY NOTE)" data-es="📜 BITÁCORA DE APRENDIZAJE (NOTA DE TRANSPARENCIA)">📜 LEARNING LOG (TRANSPARENCY NOTE)</h4>
-                <p data-translate 
-                    data-en="When launching the contract in September 2026, we made the rookie mistake of using typical FOMO hype language in the Pons description (text that remains immutably recorded on the platform). Later, we tried building on X with zero budget, where we got saturated by spam bot networks and banned for sharing our educational content. We learned firsthand that path builds nothing real. Today we keep the exact same clean, renounced contract, with the lesson fully learned: zero hype, zero bots, and 100% real education." 
-                    data-es="Al lanzar el contrato en septiembre de 2026 cometimos el error de novato de usar el lenguaje típico del FOMO en la descripción de Pons (texto que queda grabado de forma inmutable en la plataforma). Después fuimos a intentar construir en X sin presupuesto, donde fuimos saturados por redes de bots de spam y baneados por compartir nuestro contenido educativo. Aprendimos por experiencia propia que ese camino no construye nada real. Hoy mantenemos el mismo contrato limpio y renunciado, pero con la lección bien aprendida: cero humo, cero bots y 100% educación real.">
-                    When launching the contract in September 2026, we made the rookie mistake of using typical FOMO hype language in the Pons description (text that remains immutably recorded on the platform). Later, we tried building on X with zero budget, where we got saturated by spam bot networks and banned for sharing our educational content. We learned firsthand that path builds nothing real. Today we keep the exact same clean, renounced contract, with the lesson fully learned: zero hype, zero bots, and 100% real education.
-                </p>
-            </div>
-        </section>
-        <!-- ==========================================================================
-             SECCIÓN 6: LAS 5 BOTELLAS DE RON (SÁTIRA DE TOKENOMICS)
-             ========================================================================== -->
-        <section class="banner-continuo-ron">
-            <div class="bodega-banner-header">
-                <h3 data-translate data-en="🍾 OFFICIAL EDICT: THE 5 RUM BOTTLES (TOKENOMICS SATIRE)" data-es="🍾 EDICTO OFICIAL: LAS 5 BOTELLAS DE RON (SÁTIRA DE TOKENOMICS)">🍾 OFFICIAL EDICT: THE 5 RUM BOTTLES (TOKENOMICS SATIRE)</h3>
-                <p class="satire-subtitle" data-translate data-en="Visual satire: 5 equal slices of 0% for the team. In reality, 100% of tokens live on the Pons curve." data-es="Sátira visual: 5 partes iguales de 0% para el equipo. En la realidad, el 100% de los tokens vive en la curva de Pons.">Visual satire: 5 equal slices of 0% for the team. In reality, 100% of tokens live on the Pons curve.</p>
-            </div>
+<div class="accordion-card">
+<div class="accordion-header">
+<div class="accordion-header-left" data-translate data-es="Paso 2 — ¿Cómo encontrar nuestra bandada?" data-en="Step 2 — How to Find Our Flock?">Paso 2 — ¿Cómo encontrar nuestra bandada?</div>
+<span class="accordion-chevron">▼</span>
+</div>
+<div class="accordion-body">
+<div class="accordion-content-inner" data-translate data-es="Podríamos llenarte de marketing, videos llamativos y usar los trucos más sucios que te puedas imaginar, pero eso no es comunidad —y además nosotros ya caímos en eso, y tú también—. Así que nos preguntamos: ¿por qué no usar plataformas donde realmente esté la gente y no granjas llenas de bots? Por y para tu protección utilizaremos dos espacios auditados y probados: Binance Square (donde ya tenemos nuestra cuenta activa @LinguaMemeCoin) y Farcaster (una red más nueva pero muy sólida que habilitaremos más adelante). Vamos paso a paso: no te preocupes por la fecha de creación, porque toda la información oficial saldrá únicamente desde nuestros perfiles verificados aquí. Cuando veamos que la comunidad esté fuerte, compartiremos los enlaces oficiales del token allí —aunque desde este mismo momento puedes ir probando el sitio y la curva directamente—. No te dejes llevar por logos, notas de prensa ni enlaces externos: sigue únicamente las cuentas oficiales." data-en="We could flood you with flashy videos and dirty marketing tricks, yet that is not community—and we already fell for that, just like you. So we asked: why not use platforms where real people gather instead of bot farms? For your protection, we use two proven spaces: Binance Square (where our active account @LinguaMemeCoin is live) and Farcaster (a solid newer network we will enable later). We move step by step: official updates come strictly from our verified profiles listed here. Distrust logos, press releases, or outside links—follow only official accounts.">Podríamos llenarte de marketing, videos llamativos y usar los trucos más sucios que te puedas imaginar, pero eso no es comunidad —y además nosotros ya caímos en eso, y tú también—. Así que nos preguntamos: ¿por qué no usar plataformas donde realmente esté la gente y no granjas llenas de bots? Por y para tu protección utilizaremos dos espacios auditados y probados: Binance Square (donde ya tenemos nuestra cuenta activa @LinguaMemeCoin) y Farcaster (una red más nueva pero muy sólida que habilitaremos más adelante). Vamos paso a paso: no te preocupes por la fecha de creación, porque toda la información oficial saldrá únicamente desde nuestros perfiles verificados aquí. Cuando veamos que la comunidad esté fuerte, compartiremos los enlaces oficiales del token allí —aunque desde este mismo momento puedes ir probando el sitio y la curva directamente—. No te dejes llevar por logos, notas de prensa ni enlaces externos: sigue únicamente las cuentas oficiales.</div>
+</div>
+</div>
 
-            <div class="unificado-bodega-row">
-                <div class="pie-chart-wrapper">
-                    <div class="pie-chart-conic"></div>
-                </div>
-                <div class="pie-chart-legends">
-                    <div class="legend-item">
-                        <span class="legend-color p1"></span>
-                        <strong data-translate data-en="🥃 20% PUBLIC PRESALE (The Personal Chest)" data-es="🥃 20% PREVENTA PÚBLICA (El Cofre Personal)">🥃 20% PUBLIC PRESALE (The Personal Chest)</strong>
-                        <p data-translate data-en="0% Team Reserve. 100% was deployed directly onto the On-Chain Lab curve (Pons)." data-es="0% Reserva de equipo. El 100% fue desplegado directo en la curva del Laboratorio On-Chain (Pons).">0% Team Reserve. 100% was deployed directly onto the On-Chain Lab curve (Pons).</p>
-                    </div>
-                    <div class="legend-item">
-                        <span class="legend-color p2"></span>
-                        <strong data-translate data-en="🥃 20% LIQUIDITY POOL (The Flyers Alliance)" data-es="🥃 20% POOL DE LIQUIDEZ (La Alianza de los Voladores)">🥃 20% LIQUIDITY POOL (The Flyers Alliance)</strong>
-                        <p data-translate data-en="0% Insider control. Automatic migration and permanent lock on Free Port Uniswap upon reaching the 4.20 ETH goal." data-es="0% Control interno. Migración automática y bloqueo permanente en Puerto Libre Uniswap al llegar a la meta de 4.20 ETH.">0% Insider control. Automatic migration and permanent lock on Free Port Uniswap upon reaching the 4.20 ETH goal.</p>
-                    </div>
-                    <div class="legend-item">
-                        <span class="legend-color p3"></span>
-                        <strong data-translate data-en="🥃 20% OPEN LAUNCH (The Abyss Defender)" data-es="🥃 20% LANZAMIENTO ABIERTO (El Defensor del Abismo)">🥃 20% OPEN LAUNCH (The Abyss Defender)</strong>
-                        <p data-translate data-en="0% Whitelists and 0% private presales. Equal rules for everyone from second one." data-es="0% Listas blancas (whitelists) y 0% preventas privadas. Reglas iguales para todos desde el segundo uno.">0% Whitelists and 0% private presales. Equal rules for everyone from second one.</p>
-                    </div>
-                    <div class="legend-item">
-                        <span class="legend-color p4"></span>
-                        <strong data-translate data-en="🥃 20% CREW INCENTIVES (Real Buccaneers)" data-es="🥃 20% INCENTIVOS DE LA TRIPULACIÓN (Bucaneros Reales)">🥃 20% CREW INCENTIVES (Real Buccaneers)</strong>
-                        <p data-translate data-en="0% Tokens held by creators. The entire supply is freely available on the market." data-es="0% Tokens retenidos por creadores. Toda la oferta está disponible libremente en el mercado.">0% Tokens held by creators. The entire supply is freely available on the market.</p>
-                    </div>
-                    <div class="legend-item">
-                        <span class="legend-color p5"></span>
-                        <strong data-translate data-en="🥃 20% ORGANIC BURN & SUSTAINABILITY (Late Boardings)" data-es="🥃 20% QUEMA ORGÁNICA Y SOSTENIBILIDAD (Abordajes Tardíos)">🥃 20% ORGANIC BURN & SUSTAINABILITY (Late Boardings)</strong>
-                        <p data-translate data-en="0% Tokens printed for marketing. Everything is funded by the transparent 3% ETH creator fee on Pons (minimum 50% allocated to milestone buybacks and burns)." data-es="0% Tokens impresos para marketing. Todo se financia con el 3% transparente de comisión de creador en ETH en Pons (mínimo 50% destinado a recompras y quemas por hitos).">0% Tokens printed for marketing. Everything is funded by the transparent 3% ETH creator fee on Pons (minimum 50% allocated to milestone buybacks and burns).</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- ==========================================================================
-             SECCIÓN 7: MANUAL DE SUPERVIVENCIA PRÁCTICA (3 COLUMNAS)
-             ========================================================================== -->
-        <section class="banner-continuo-sotano-contrabando">
-            <div class="sotano-banner-header">
-                <h3 data-translate data-en="🛡️ PRACTICAL SURVIVAL MANUAL (STEP-BY-STEP)" data-es="🛡️ MANUAL DE SUPERVIVENCIA PRÁCTICA (PASO A PASO)">🛡️ PRACTICAL SURVIVAL MANUAL (STEP-BY-STEP)</h3>
-            </div>
-            <div class="unificado-sotano-row-3">
-                <div class="barril-col">
-                    <h4 data-translate data-en="🗺️ 1. BURNER WALLET & NETWORK" data-es="🗺️ 1. BILLETERA DESECHABLE Y RED">🗺️ 1. BURNER WALLET & NETWORK</h4>
-                    <p data-translate data-en="<strong>Safety first:</strong> On blockchain there is no customer support or refunds. If you delete this wallet without writing down its words, your funds are gone forever." data-es="<strong>Por tu seguridad:</strong> En blockchain no hay soporte técnico ni devoluciones; si pierdes o borras esta billetera sin guardar sus palabras, todo se pierde para siempre."><strong>Safety first:</strong> On blockchain there is no customer support or refunds. If you delete this wallet without writing down its words, your funds are gone forever.</p>
-                    <ul>
-                        <li data-translate data-en="<strong>Create an Independent Wallet:</strong> Open MetaMask, Rabby, Trust Wallet, or Binance Web3 Wallet and create a brand-new wallet with its own 12-word seed phrase (not just a sub-account)." data-es="<strong>Crea una Billetera Independiente:</strong> Abre MetaMask, Rabby, Trust Wallet o Binance Web3 Wallet y crea una cartera totalmente nueva con sus propias 12 palabras (no solo una subcuenta)."><strong>Create an Independent Wallet:</strong> Open MetaMask, Rabby, Trust Wallet, or Binance Web3 Wallet and create a brand-new wallet with its own 12-word seed phrase (not just a sub-account).</li>
-                        <li data-translate data-en="<strong>Write Words on Paper:</strong> Store your 12 words physically on paper. Never take screenshots or send them via chat." data-es="<strong>Guarda tus 12 Palabras en Papel:</strong> Escríbelas en papel físico. Nunca tomes capturas de pantalla ni las envíes por chats."><strong>Write Words on Paper:</strong> Store your 12 words physically on paper. Never take screenshots or send them via chat.</li>
-                        <li data-translate data-en="<strong>Official Robinhood Chain Data:</strong> Name: Robinhood Chain | Chain ID: 4663 | Symbol: ETH | Explorer: blockscout.com" data-es="<strong>Datos Oficiales Robinhood Chain:</strong> Nombre: Robinhood Chain | Chain ID: 4663 | Símbolo: ETH | Explorador: blockscout.com"><strong>Official Robinhood Chain Data:</strong> Name: Robinhood Chain | Chain ID: 4663 | Symbol: ETH | Explorer: blockscout.com</li>
-                    </ul>
-                    <button class="copy-chip-btn" id="btn-copy-rpc" data-translate data-en="📋 COPY RPC: https://robinhood.com" data-es="📋 COPIAR RPC: https://robinhood.com">📋 COPY RPC: https://robinhood.com</button>
-                </div>
+<div class="accordion-card">
+<div class="accordion-header">
+<div class="accordion-header-left" data-translate data-es="Paso 3 — ¿Por qué Pons Family y Robinhood Chain?" data-en="Step 3 — Why Pons Family and Robinhood Chain?">Paso 3 — ¿Por qué Pons Family y Robinhood Chain?</div>
+<span class="accordion-chevron">▼</span>
+</div>
+<div class="accordion-body">
+<div class="accordion-content-inner" data-translate data-es="Sencillo: al ser un proyecto nuevo y sin presupuesto, decidimos darle una oportunidad a una red joven y económica donde cualquiera pueda practicar sin que las comisiones se coman su dinero. Además, ¿para qué gastar en webs privadas pesadas con pasarelas de pago donde tú nunca tendrías el control real de nada, si estas herramientas descentralizadas ya funcionan? Nada mejor que ser tú mismo el dueño de tus activos en todo momento. En Pons todo opera bajo una curva automatizada abierta: el contrato inteligente custodia la liquidez sin que nadie pueda vaciarla ni manipularla, y tú puedes comprar o vender libremente en cualquier segundo sin bloqueos ni esperas. Todo funciona con reglas matemáticas transparentes, sin botones ocultos ni intervención humana." data-en="Simple: as a brand-new project with zero budget, we chose a young, low-cost network where anyone can practice without gas fees eating their funds. Why waste money on heavy private websites where you never control anything when decentralized tools already work? Nothing beats owning your assets directly at all times. On Pons everything runs on an open automated bonding curve: the smart contract custodies liquidity so nobody can drain or manipulate it, and you can buy or sell freely at any second with zero lockups or human interference.">Sencillo: al ser un proyecto nuevo y sin presupuesto, decidimos darle una oportunidad a una red joven y económica donde cualquiera pueda practicar sin que las comisiones se coman su dinero. Además, ¿para qué gastar en webs privadas pesadas con pasarelas de pago donde tú nunca tendrías el control real de nada, si estas herramientas descentralizadas ya funcionan? Nada mejor que ser tú mismo el dueño de tus activos en todo momento. En Pons todo opera bajo una curva automatizada abierta: el contrato inteligente custodia la liquidez sin que nadie pueda vaciarla ni manipularla, y tú puedes comprar o vender libremente en cualquier segundo sin bloqueos ni esperas. Todo funciona con reglas matemáticas transparentes, sin botones ocultos ni intervención humana.</div>
+</div>
+</div>
 
-                <div class="barril-col">
-                    <h4 data-translate data-en="🔭 2. CHECK 3 TIMES IN THE PERISCOPE" data-es="🔭 2. REVISA 3 VECES EN EL PERISCOPIO">🔭 2. CHECK 3 TIMES IN THE PERISCOPE</h4>
-                    <ul>
-                        <li data-translate data-en="<strong>Never use third-party links:</strong> Enter strictly from this official site, The Clinic (Binance Square), or The Apothecary (Farcaster)." data-es="<strong>Nunca uses enlaces de terceros:</strong> Entra solo desde esta web, La Consulta (Binance Square) o El Boticario (Farcaster)."><strong>Never use third-party links:</strong> Enter strictly from this official site, The Clinic (Binance Square), or The Apothecary (Farcaster).</li>
-                        <li data-translate data-en="<strong>Inspect Pons before connecting:</strong> Verify the URL (ponsfamily.com), network (4663), and exact contract address." data-es="<strong>Inspecciona Pons antes de conectar:</strong> Verifica la URL (ponsfamily.com), la red (4663) y el contrato exacto."><strong>Inspect Pons before connecting:</strong> Verify the URL (ponsfamily.com), network (4663), and exact contract address.</li>
-                        <li data-translate data-en="<strong>What to verify on Blockscout:</strong> (1) Verified contract code with green checkmark, (2) Holder distribution inside the curve, and (3) Owner field set to 0x0000...0000 (renounced)." data-es="<strong>Qué mirar al auditar en Blockscout:</strong> (1) Código verificado con sello verde, (2) Distribución en Holders dentro de la curva, y (3) Casilla owner en 0x0000...0000 (contrato renunciado)."><strong>What to verify on Blockscout:</strong> (1) Verified contract code with green checkmark, (2) Holder distribution inside the curve, and (3) Owner field set to 0x0000...0000 (renounced).</li>
-                    </ul>
-                    <button class="copy-chip-btn" id="btn-copy-ca" data-translate data-en="📋 COPY CA: 0x54BF...4020" data-es="📋 COPIAR CA: 0x54BF...4020">📋 COPY CA: 0x54BF...4020</button>
-                </div>
+<div class="accordion-card">
+<div class="accordion-header">
+<div class="accordion-header-left" data-translate data-es="Paso 4 — Cuando al fin abrimos las alas (Salida Automática a Uniswap)" data-en="Step 4 — When We Finally Spread Our Wings (Automatic Exit to Uniswap)">Paso 4 — Cuando al fin abrimos las alas (Salida Automática a Uniswap)</div>
+<span class="accordion-chevron">▼</span>
+</div>
+<div class="accordion-body"> 
+<div class="accordion-content-inner" data-translate data-es="Cuando al fin abrimos las alas, nada mejor que premiar el apoyo de la comunidad con la salida libre al mar cripto: sin tiempos de espera, sin airdrops bloqueados y sin páginas externas de reclamación que te comen el gas en comisiones hasta costar más sacar tus monedas que lo que valen. Aquí no podemos cambiarte fechas ni estirar la recaudación —que además es corta—. Tampoco podemos sacar la liquidez para abrir un fondo manual con lo que nosotros queramos y dejarte frustrado preguntándote por qué el token cayó tanto si supuestamente se recaudó mucho. Acá quien manda es Pons, el contrato inteligente y Uniswap: todo queda bloqueado y es totalmente auditable. No podemos esconderte nada, y realmente no queremos hacerlo. Si nos tardamos 1 día, mejor; si nos tardamos más, no importa, mientras tú no pierdas tu tiempo y dinero. Cuida tus centavos." data-en="When we finally spread our wings, nothing beats rewarding community support with a free exit to the open crypto sea: zero waiting periods, zero locked airdrops, and zero external claim pages eating your gas until withdrawing costs more than your tokens are worth. We cannot alter dates or stretch fundraising, nor pull liquidity into a manual pool. Here Pons, the smart contract, and Uniswap rule: everything stays locked and 100% auditable. Protect your pennies.">Cuando al fin abrimos las alas, nada mejor que premiar el apoyo de la comunidad con la salida libre al mar cripto: sin tiempos de espera, sin airdrops bloqueados y sin páginas externas de reclamación que te comen el gas en comisiones hasta costar más sacar tus monedas que lo que valen. Aquí no podemos cambiarte fechas ni estirar la recaudación —que además es corta—. Tampoco podemos sacar la liquidez para abrir un fondo manual con lo que nosotros queramos y dejarte frustrado preguntándote por qué el token cayó tanto si supuestamente se recaudó mucho. Acá quien manda es Pons, el contrato inteligente y Uniswap: todo queda bloqueado y es totalmente auditable. No podemos esconderte nada, y realmente no queremos hacerlo. Si nos tardamos 1 día, mejor; si nos tardamos más, no importa, mientras tú no pierdas tu tiempo y dinero. Cuida tus centavos.</div>
+</div>
+</div>
+</div>
+</section>
 
-                <div class="barril-col">
-                    <h4 data-translate data-en="💥 3. LOAD RH-ETH & SET 4% SLIPPAGE" data-es="💥 3. CARGA ETH-RH Y SLIPPAGE AL 4%">💥 3. LOAD RH-ETH & SET 4% SLIPPAGE</h4>
-                    <ul>
-                        <li data-translate data-en="<strong>Option A (Binance Web3 App):</strong> Create a secondary burner wallet &gt; Buy ~$5 ETH &gt; Transfer via Arbitrum One or Base (pennies; never Ethereum ERC20) &gt; Use Bridge to move ETH to Robinhood Chain." data-es="<strong>Opción A (App de Binance):</strong> Crea billetera secundaria desechable &gt; Compra ~$5 de ETH &gt; Transfiere por red Arbitrum One o Base (centavos; nunca Ethereum ERC20) &gt; Usa Puente (Bridge) hacia Robinhood Chain."><strong>Option A (Binance Web3 App):</strong> Create a secondary burner wallet &gt; Buy ~$5 ETH &gt; Transfer via Arbitrum One or Base (pennies; never Ethereum ERC20) &gt; Use Bridge to move ETH to Robinhood Chain.</li>
-                        <li data-translate data-en="<strong>Option B (MetaMask / Rabby):</strong> Withdraw ~$5 ETH via Arbitrum One or Base, then bridge via relay.link or app.uniswap.org to Robinhood Chain (4663)." data-es="<strong>Opción B (MetaMask / Rabby):</strong> Retira ~$5 de ETH por Arbitrum One o Base, entra a relay.link o app.uniswap.org y crúzalo hacia Robinhood Chain (4663)."><strong>Option B (MetaMask / Rabby):</strong> Withdraw ~$5 ETH via Arbitrum One or Base, then bridge via relay.link or app.uniswap.org to Robinhood Chain (4663).</li>
-                        <li data-translate data-en="<strong>Always Paste Contract &amp; Set 4% Slippage:</strong> Never search by token name. Paste 0x54BF9EcF6b09E86DE19688E636a0368cc8844020 and set slippage manually to 4% minimum (never leave the 20% default)." data-es="<strong>Usa Siempre el Contrato y Slippage al 4%:</strong> Nunca busques por nombre. Pega 0x54BF9EcF6b09E86DE19688E636a0368cc8844020 y ajusta el antideslizamiento manualmente en 4% mínimo (nunca lo dejes en el 20% predeterminado)."><strong>Always Paste Contract &amp; Set 4% Slippage:</strong> Never search by token name. Paste 0x54BF9EcF6b09E86DE19688E636a0368cc8844020 and set slippage manually to 4% minimum (never leave the 20% default).</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-                        <!-- ==========================================================================
-             SECCIÓN 8: ALERTAS DE ALTA MAR (25 MONSTRUOS + 25 ICEBERGS EN ACORDEONES)
-             ========================================================================== -->
-        <section class="banner-continuo-corte-corsaria">
-            <h3 data-translate data-en="🌊 HIGH SEAS ALERTS: 25 SEA MONSTERS + 25 ICEBERGS" data-es="🌊 ALERTAS DE ALTA MAR: 25 MONSTRUOS MARINOS + 25 ICEBERGS">🌊 HIGH SEAS ALERTS: 25 SEA MONSTERS + 25 ICEBERGS</h3>
-            <p class="corte-subtitle" data-translate data-en="Click each card to inspect external traps (🐙 1–25) and common user mistakes (🧊 26–50)." data-es="Toca cada tarjeta para inspeccionar trampas externas (🐙 1–25) y errores propios que hunden tu barco (🧊 26–50).">Click each card to inspect external traps (🐙 1–25) and common user mistakes (🧊 26–50).</p>
-            <div class="grid-acordeones-30" id="alertas-faq-grid"></div>
-        </section>
+<section class="parchment-section">
+<h2 class="section-heading-parchment" data-translate data-es="5. DISTRIBUCIÓN TRANSPARENTE: LAS 5 BOTELLAS DE RON (SÁTIRA DE TOKENOMICS)" data-en="5. TRANSPARENT DISTRIBUTION: THE 5 RUM BOTTLES (TOKENOMICS SATIRE)">5. DISTRIBUCIÓN TRANSPARENTE: LAS 5 BOTELLAS DE RON (SÁTIRA DE TOKENOMICS)</h2>
+<p class="section-lead-text" data-translate data-es="En muchos lanzamientos suelen mostrarse gráficos complejos repartiendo porcentajes entre 'Marketing, Asesores, Tesorería y Preventa VIP' que terminan concentrando monedas en pocas manos. Aquí decidimos hacer nuestra propia representación visual: 5 botellas iguales donde el equipo se lleva exactamente 0 %." data-en="Many launches display complex charts splitting percentages among 'Marketing, Advisors, Treasury, and VIP Presale' that concentrate tokens in few hands. Here we created our own visual representation: 5 equal bottles where the team takes exactly 0%.">En muchos lanzamientos suelen mostrarse gráficos complejos repartiendo porcentajes entre 'Marketing, Asesores, Tesorería y Preventa VIP' que terminan concentrando monedas en pocas manos. Aquí decidimos hacer nuestra propia representación visual: 5 botellas iguales donde el equipo se lleva exactamente 0 %.</p>
+<p class="section-lead-text" data-translate data-es="Aquí no hay letra chica: lo que ves es lo que es. Toda la información es 100 % pública y auditable en la cadena de bloques: en la realidad, el 100 % de los 1,000,000,000 $THND nació libre dentro de la curva de Pons." data-en="No fine print here: what you see is what you get. All data is 100% public and auditable on-chain: in reality, 100% of the 1,000,000,000 $THND was born free inside the Pons bonding curve.">Aquí no hay letra chica: lo que ves es lo que es. Toda la información es 100 % pública y auditable en la cadena de bloques: en la realidad, el 100 % de los 1,000,000,000 $THND nació libre dentro de la curva de Pons.</p>
 
-        <!-- ==========================================================================
-             SECCIÓN 9: LAS 50 SOMBRAS DEL PERICO TIERNO (TRAVESÍA DESDE HONDURAS)
-             ========================================================================== -->
-        <section class="banner-continuo-corte-corsaria">
-            <h3 data-translate data-en="🦜 50 SHADES OF THE TENDER PARAKEET (JOURNEY FROM HONDURAS)" data-es="🦜 LAS 50 SOMBRAS DEL PERICO TIERNO (MI TRAVESÍA DESDE HONDURAS)">🦜 50 SHADES OF THE TENDER PARAKEET (JOURNEY FROM HONDURAS)</h3>
-            <p class="corte-subtitle" data-translate data-en="5 chapters of real-life experience: from $0 budget in Honduras to empirical Web3 education." data-es="5 capítulos de experiencia real: desde $0 de presupuesto en Honduras hasta educación empírica en Web3.">5 chapters of real-life experience: from $0 budget in Honduras to empirical Web3 education.</p>
-            <div class="grid-acordeones-30" id="sombras-faq-grid"></div>
-        </section>
+<div class="rum-bottles-layout">
+<div class="pie-chart-wrapper">
+<div class="pie-chart-conic"></div>
+<div class="pie-caption" data-translate data-es="5 Botellas · 0 % Equipo" data-en="5 Bottles · 0% Team">5 Botellas · 0 % Equipo</div>
+</div>
+<div class="rum-legends-list">
+<div class="legend-item">
+<span class="legend-color p1"></span>
+<strong data-translate data-es="20 % Preventa Privada (El Cofre Personal)" data-en="20% Private Presale (The Personal Chest)">20 % Preventa Privada (El Cofre Personal)</strong>
+<p data-translate data-es="0 % Reserva del Equipo. El 100 % se desplegó directamente en el mercado abierto de Pons sin ventas privadas." data-en="0% Team Reserve. 100% deployed directly into the open Pons market with zero private sales.">0 % Reserva del Equipo. El 100 % se desplegó directamente en el mercado abierto de Pons sin ventas privadas.</p>
+</div>
+<div class="legend-item">
+<span class="legend-color p2"></span>
+<strong data-translate data-es="20 % Fondo de Liquidez (La Alianza de los Voladores)" data-en="20% Liquidity Pool (The Flyers' Alliance)">20 % Fondo de Liquidez (La Alianza de los Voladores)</strong>
+<p data-translate data-es="0 % Control Interno. Migración automática y bloqueo permanente en Uniswap al alcanzar los 4.20 ETH." data-en="0% Insider Control. Automatic migration and permanent burn-lock on Uniswap upon reaching 4.20 ETH.">0 % Control Interno. Migración automática y bloqueo permanente en Uniswap al alcanzar los 4.20 ETH.</p>
+</div>
+<div class="legend-item">
+<span class="legend-color p3"></span>
+<strong data-translate data-es="20 % Lanzamiento Abierto (El Defensor del Abismo)" data-en="20% Fair Open Launch (Defender of the Abyss)">20 % Lanzamiento Abierto (El Defensor del Abismo)</strong>
+<p data-translate data-es="0 % Listas Blancas (Whitelists). Reglas iguales para todo el mundo desde el segundo uno." data-en="0% Whitelists. Equal rules for everyone from second one.">0 % Listas Blancas (Whitelists). Reglas iguales para todo el mundo desde el segundo uno.</p>
+</div>
+<div class="legend-item">
+<span class="legend-color p4"></span>
+<strong data-translate data-es="20 % Incentivos de Tripulación (Bucaneros Reales)" data-en="20% Crew Incentives (Real Buccaneers)">20 % Incentivos de Tripulación (Bucaneros Reales)</strong>
+<p data-translate data-es="0 % Tokens en Manos de Creadores. Todo el suministro está libre en circulación." data-en="0% Tokens Held by Creators. Entire supply circulates freely.">0 % Tokens en Manos de Creadores. Todo el suministro está libre en circulación.</p>
+</div>
+<div class="legend-item">
+<span class="legend-color p5"></span>
+<strong data-translate data-es="20 % Sostenibilidad del Laboratorio (Abordajes Tardíos)" data-en="20% Lab Sustainability (Late Boardings)">20 % Sostenibilidad del Laboratorio (Abordajes Tardíos)</strong>
+<p data-translate data-es="0 % Tokens Impresos para Marketing. Todo se sostiene únicamente con la comisión transparente del 3 % en ETH dentro de Pons (El Fondo Secreto del Capitán)." data-en="0% Tokens Printed for Marketing. Sustained solely by the transparent 3% ETH fee on Pons (The Captain's Secret Fund).">0 % Tokens Impresos para Marketing. Todo se sostiene únicamente con la comisión transparente del 3 % en ETH dentro de Pons (El Fondo Secreto del Capitán).</p>
+</div>
+</div>
+</div>
 
-        <!-- ==========================================================================
-             SECCIÓN 10: 5 PREGUNTAS REALES ANTES DE ZARPAR (FAQ DIRECTO)
-             ========================================================================== -->
-        <section class="pergamino-manifiesto-guerra">
-            <h3 class="tactics-title" data-translate data-en="❓ 5 REAL QUESTIONS BEFORE SETTING SAIL (QUICK FAQ)" data-es="❓ 5 PREGUNTAS REALES ANTES DE ZARPAR (FAQ RÁPIDO)">❓ 5 REAL QUESTIONS BEFORE SETTING SAIL (QUICK FAQ)</h3>
-            <div class="tactics-grid">
-                <div class="tactic-item">
-                    <span data-translate data-en="1. CAN I SELL MY $THND TOKENS AT ANY TIME OR ARE THEY LOCKED?" data-es="1. ¿PUEDO VENDER MIS TOKENS $THND EN CUALQUIER MOMENTO O QUEDAN BLOQUEADOS?">1. CAN I SELL MY $THND TOKENS AT ANY TIME OR ARE THEY LOCKED?</span>
-                    <p data-translate data-en="You can buy and sell at any time with zero lockups or waiting periods inside The On-Chain Lab curve (Pons) and later on Free Port Uniswap, remembering to set slippage to 4%." data-es="Puedes comprar y vender en cualquier momento sin bloqueos ni periodos de espera dentro de la curva de El Laboratorio On-Chain (Pons) y luego en Puerto Libre Uniswap, recordando ajustar el slippage al 4%.">You can buy and sell at any time with zero lockups or waiting periods inside The On-Chain Lab curve (Pons) and later on Free Port Uniswap, remembering to set slippage to 4%.</p>
-                </div>
-                <div class="tactic-item">
-                    <span data-translate data-en="2. HOW DO I VERIFY LIQUIDITY WILL LOCK ON UNISWAP AT 4.20 ETH?" data-es="2. ¿CÓMO COMPRUEBO QUE LA LIQUIDEZ SE BLOQUEARÁ EN UNISWAP AL LLEGAR A 4.20 ETH?">2. HOW DO I VERIFY LIQUIDITY WILL LOCK ON UNISWAP AT 4.20 ETH?</span>
-                    <p data-translate data-en="It is hardcoded directly into the open-source Pons curve contract (0x16c8fe…26b2d8), auditable by anyone in The Periscope (Blockscout) with zero human intervention." data-es="Está programado directamente en el código abierto del contrato de curva en Pons (0x16c8fe…26b2d8), auditable por cualquiera en El Periscopio (Blockscout) sin intervención humana.">It is hardcoded directly into the open-source Pons curve contract (0x16c8fe…26b2d8), auditable by anyone in The Periscope (Blockscout) with zero human intervention.</p>
-                </div>
-                <div class="tactic-item">
-                    <span data-translate data-en="3. WHAT HAPPENS IF THE CURVE NEVER REACHES 4.20 ETH?" data-es="3. ¿QUÉ PASA SI LA CURVA NUNCA LLEGA A LOS 4.20 ETH?">3. WHAT HAPPENS IF THE CURVE NEVER REACHES 4.20 ETH?</span>
-                    <p data-translate data-en="We have no rush and never force it to fill. Meanwhile, it operates as an open market and a low-cost practical workshop to learn Web3 safely." data-es="No tenemos prisa ni obligamos a llenarla. Mientras tanto, funciona como un mercado abierto y un taller práctico de bajo costo para aprender Web3 de forma segura.">We have no rush and never force it to fill. Meanwhile, it operates as an open market and a low-cost practical workshop to learn Web3 safely.</p>
-                </div>
-                <div class="tactic-item">
-                    <span data-translate data-en="4. HOW DO I KNOW TELEGRAM, BINANCE SQUARE, OR FARCASTER ARE REAL?" data-es="4. ¿CÓMO SÉ QUE TELEGRAM, BINANCE SQUARE O FARCASTER SON LOS REALES?">4. HOW DO I KNOW TELEGRAM, BINANCE SQUARE, OR FARCASTER ARE REAL?</span>
-                    <p data-translate data-en="Enter strictly through the links pinned on this official website. Remember: Waiting Room (Telegram) is paused until 200 real members, and we will NEVER DM you first." data-es="Entra únicamente desde los enlaces fijados en esta web oficial. Recuerda: Sala de Espera (Telegram) está en pausa hasta 200 miembros reales, y JAMÁS te escribiremos primero por privado.">Enter strictly through the links pinned on this official website. Remember: Waiting Room (Telegram) is paused until 200 real members, and we will NEVER DM you first.</p>
-                </div>
-                <div class="tactic-item" style="grid-column: 1 / -1;">
-                    <span data-translate data-en="5. IF I USE THE WRONG NETWORK OR LOSE MY KEY, CAN THE TEAM RECOVER MY FUNDS?" data-es="5. SI ME EQUIVOCO DE RED O PIERDO MI CLAVE, ¿EL EQUIPO PUEDE RECUPERAR MIS FONDOS?">5. IF I USE THE WRONG NETWORK OR LOSE MY KEY, CAN THE TEAM RECOVER MY FUNDS?</span>
-                    <p data-translate data-en="No. Because this is a 100% non-custodial blockchain environment, nobody can reverse transactions or recover lost wallets. Always run the penny test first." data-es="No. Al ser un entorno blockchain 100% no custodial, nadie puede revertir transacciones ni recuperar carteras perdidas. Haz siempre la prueba de los centavos primero.">No. Because this is a 100% non-custodial blockchain environment, nobody can reverse transactions or recover lost wallets. Always run the penny test first.</p>
-                </div>
-            </div>
-        </section>
-        <!-- ==========================================================================
-             SECCIÓN 11: LAS 10 TORMENTAS INESPERADAS Y PIE DE PÁGINA LEGAL
-             ========================================================================== -->
-        <section class="banner-continuo-descargos-finales">
-            <h2 class="monumental-brand-title" data-translate data-en="⛈️ THE 10 UNEXPECTED STORMS" data-es="⛈️ LAS 10 TORMENTAS INESPERADAS">⛈️ THE 10 UNEXPECTED STORMS</h2>
-            <div class="grid-tormentas-10">
-                <div class="tormenta-card">
-                    <strong data-translate data-en="🌪️ Storm 01 (20% Slippage)" data-es="🌪️ Tormenta 01 (Slippage al 20%)">🌪️ Storm 01 (20% Slippage)</strong>
-                    <p data-translate data-en="Leaving slippage at 20% allows bots to sandwich your balance; always set it manually to 4% minimum." data-es="Dejar el antideslizamiento en 20% permite que bots muerdan tu saldo; ponlo siempre en 4% mínimo.">Leaving slippage at 20% allows bots to sandwich your balance; always set it manually to 4% minimum.</p>
-                </div>
-                <div class="tormenta-card">
-                    <strong data-translate data-en="🌊 Storm 02 (The Graduation Whirlpool)" data-es="🌊 Tormenta 02 (El Remolino de la Graduación)">🌊 Storm 02 (The Graduation Whirlpool)</strong>
-                    <p data-translate data-en="Never click fake pages asking you to 'migrate tokens'; the move from Pons to Uniswap is 100% automatic." data-es="No hagas clic en páginas falsas para 'migrar tokens'; el paso de Pons a Uniswap es 100% automático.">Never click fake pages asking you to 'migrate tokens'; the move from Pons to Uniswap is 100% automatic.</p>
-                </div>
-                <div class="tormenta-card">
-                    <strong data-translate data-en="⚡ Storm 03 (The Wrong Network)" data-es="⚡ Tormenta 03 (La Red Equivocada)">⚡ Storm 03 (The Wrong Network)</strong>
-                    <p data-translate data-en="Sending ETH via ERC-20 or another network sinks your funds; use only bridged RH-ETH on Robinhood Chain (4663)." data-es="Enviar ETH por ERC-20 u otra red hunde tus fondos; usa solo ETH-RH puenteado para Robinhood Chain (4663).">Sending ETH via ERC-20 or another network sinks your funds; use only bridged RH-ETH on Robinhood Chain (4663).</p>
-                </div>
-                <div class="tormenta-card">
-                    <strong data-translate data-en="⛽ Storm 04 (Stranded Ship)" data-es="⛽ Tormenta 04 (El Barco Varado)">⛽ Storm 04 (Stranded Ship)</strong>
-                    <p data-translate data-en="Spending 100% of your RH-ETH leaves you without gas to sell or move; always keep a small spare balance." data-es="Gastar el 100% de tu ETH-RH te deja sin gas para vender o mover; deja siempre un sobrante libre.">Spending 100% of your RH-ETH leaves you without gas to sell or move; always keep a small spare balance.</p>
-                </div>
-                <div class="tormenta-card">
-                    <strong data-translate data-en="🕸️ Storm 05 (False Lighthouses)" data-es="🕸️ Tormenta 05 (Los Faros Falsos)">🕸️ Storm 05 (False Lighthouses)</strong>
-                    <p data-translate data-en="Never search for bridges or DEXs on Google ads; use only verified links and bookmark them." data-es="No busques puentes ni DEX en anuncios de Google; usa solo enlaces verificados y guárdalos en favoritos.">Never search for bridges or DEXs on Google ads; use only verified links and bookmark them.</p>
-                </div>
-                <div class="tormenta-card">
-                    <strong data-translate data-en="✍️ Storm 06 (Signing Blindfolded)" data-es="✍️ Tormenta 06 (Firmar con los Ojos Cerrados)">✍️ Storm 06 (Signing Blindfolded)</strong>
-                    <p data-translate data-en="Always read carefully before signing Approve/Permit requests and revoke old approvals regularly." data-es="Lee siempre antes de firmar permisos (Approve/Permit) y revoca aprobaciones viejas.">Always read carefully before signing Approve/Permit requests and revoke old approvals regularly.</p>
-                </div>
-                <div class="tormenta-card">
-                    <strong data-translate data-en="📶 Storm 07 (Public WiFi)" data-es="📶 Tormenta 07 (WiFi Público)">📶 Storm 07 (Public WiFi)</strong>
-                    <p data-translate data-en="Never operate crypto wallets on open café or airport WiFi; use mobile data or a trusted private network." data-es="Nunca operes billeteras cripto en redes abiertas de cafés o aeropuertos; usa tus datos móviles o red privada.">Never operate crypto wallets on open café or airport WiFi; use mobile data or a trusted private network.</p>
-                </div>
-                <div class="tormenta-card">
-                    <strong data-translate data-en="📋 Storm 08 (Clipboard Malware)" data-es="📋 Tormenta 08 (Virus del Portapapeles)">📋 Storm 08 (Clipboard Malware)</strong>
-                    <p data-translate data-en="Always verify the first 5 and last 5 characters of an address after pasting it." data-es="Revisa siempre los primeros 5 y últimos 5 caracteres de una dirección después de pegarla.">Always verify the first 5 and last 5 characters of an address after pasting it.</p>
-                </div>
-                <div class="tormenta-card">
-                    <strong data-translate data-en="🔌 Storm 09 (Pirate Extensions)" data-es="🔌 Tormenta 09 (Extensiones Piratas)">🔌 Storm 09 (Pirate Extensions)</strong>
-                    <p data-translate data-en="Download wallets strictly from their official websites and keep your browser clean of unknown add-ons." data-es="Descarga carteras solo desde sus webs oficiales y mantén limpio tu navegador.">Download wallets strictly from their official websites and keep your browser clean of unknown add-ons.</p>
-                </div>
-                <div class="tormenta-card">
-                    <strong data-translate data-en="🤯 Storm 10 (Stuck Transaction Panic)" data-es="🤯 Tormenta 10 (Pánico de Transacción Atascada)">🤯 Storm 10 (Stuck Transaction Panic)</strong>
-                    <p data-translate data-en="Never click 'Confirm' 5 times in a row if a transaction takes a few seconds; wait and check The Periscope (Blockscout)." data-es="Nunca aprietes 'Confirmar' 5 veces seguidas si tarda unos segundos; espera y revisa El Periscopio (Blockscout).">Never click 'Confirm' 5 times in a row if a transaction takes a few seconds; wait and check The Periscope (Blockscout).</p>
-                </div>
-            </div>
+<div class="extra-bottle-callout">
+<p data-translate data-es="<strong>La Botella Extra (Uso Abierto y Responsabilidad Individual):</strong> Al ser un contrato abierto, renunciado y sin reservas ocultas, no existen cuotas destinadas a terceros ni promesas de adopción corporativa. El uso que cada individuo o participante decida darle a $THND en el mercado abierto es exclusivamente su propia responsabilidad; el propósito de Project Lingua siempre fue y seguirá siendo la prevención y la educación." data-en="<strong>The Extra Bottle (Open Use & Individual Responsibility):</strong> As an open, renounced contract with zero hidden reserves, no quotas belong to third parties and no corporate adoption is promised. How each participant uses $THND in the open market is solely their own responsibility; Project Lingua's purpose has always been prevention and education."><strong>La Botella Extra (Uso Abierto y Responsabilidad Individual):</strong> Al ser un contrato abierto, renunciado y sin reservas ocultas, no existen cuotas destinadas a terceros ni promesas de adopción corporativa. El uso que cada individuo o participante decida darle a $THND en el mercado abierto es exclusivamente su propia responsabilidad; el propósito de Project Lingua siempre fue y seguirá siendo la prevención y la educación.</p>
+<a href="tesoro.html" class="cta-primary-btn" data-translate data-es="💎 Entrar al Cofre del Tesoro: Ver las Reglas Auditables del Contrato →" data-en="💎 Enter the Treasure Chest: View Auditable Contract Rules →">💎 Entrar al Cofre del Tesoro: Ver las Reglas Auditables del Contrato →</a>
+</div>
+</section> 
+<section class="parchment-section">
+<h2 class="section-heading-parchment" data-translate data-es="6. RADAR DE ALTAMAR: LAS 5 TRAMPAS MÁS COMUNES VS. NUESTROS 5 ESCUDOS" data-en="6. HIGH SEAS RADAR: THE 5 MOST COMMON TRAPS VS. OUR 5 SHIELDS">6. RADAR DE ALTAMAR: LAS 5 TRAMPAS MÁS COMUNES VS. NUESTROS 5 ESCUDOS</h2>
 
-            <div class="footer-legal-box">
-                <p data-translate 
-                    data-en="<strong>Legal Disclaimer:</strong> Tender Parakeet ($THND) — Project Lingua. 100% educational and community-driven space. We are not financial advisors, we do not sell trading signals, and we do not guarantee returns. Every user is solely responsible for their own decisions and blockchain transactions." 
-                    data-es="<strong>Pie de Página (Aviso Legal):</strong> Tender Parakeet ($THND) — Project Lingua. Espacio 100% educativo y comunitario. No somos asesores financieros, no vendemos señales ni garantizamos rendimientos. Cada usuario es responsable de sus propias decisiones y transacciones en la blockchain.">
-                    <strong>Legal Disclaimer:</strong> Tender Parakeet ($THND) — Project Lingua. 100% educational and community-driven space. We are not financial advisors, we do not sell trading signals, and we do not guarantee returns. Every user is solely responsible for their own decisions and blockchain transactions.
-                </p>
-            </div>
-        </section>
+<div class="radar-pair-card">
+<div class="radar-trap" data-translate data-es="1. La Trampa (Honeypot / Impuesto Oculto): Proyectos que te dejan comprar sin problema, pero bloquean las ventas o suben el impuesto al 90 %." data-en="1. The Trap (Honeypot / Hidden Tax): Projects letting you buy easily, then blocking sales or cranking tax to 90%.">1. La Trampa (Honeypot / Impuesto Oculto): Proyectos que te dejan comprar sin problema, pero bloquean las ventas o suben el impuesto al 90 %.</div>
+<div class="radar-shield" data-translate data-es="<strong>Nuestro Escudo:</strong> Código abierto y renunciado (0x0000000000000000000000000000000000000000). Impuesto de transferencia fijo en 0 % que nadie puede alterar." data-en="<strong>Our Shield:</strong> Open, renounced code (0x0000000000000000000000000000000000000000). Fixed 0% transfer tax nobody can alter."><strong>Nuestro Escudo:</strong> Código abierto y renunciado (0x0000000000000000000000000000000000000000). Impuesto de transferencia fijo en 0 % que nadie puede alterar.</div>
+</div>
 
-        <!-- MURAL PANORÁMICO FINAL -->
-        <div class="mural-desembarco-final-container">
-            <img src="assets/rivales-pericos.png" alt="Mural Oficial Tender Parakeet — Project Lingua" class="mural-final-hd-asset">
-        </div>
+<div class="radar-pair-card">
+<div class="radar-trap" data-translate data-es="2. La Trampa (Retiro de Liquidez / Rug Pull): Creadores que conservan las llaves del fondo y vacían el dinero real en un segundo." data-en="2. The Trap (Liquidity Pull / Rug Pull): Creators keeping pool keys and draining real funds in one second.">2. La Trampa (Retiro de Liquidez / Rug Pull): Creadores que conservan las llaves del fondo y vacían el dinero real en un segundo.</div>
+<div class="radar-shield" data-translate data-es="<strong>Nuestro Escudo:</strong> Curva automatizada en Pons que migra sola a Uniswap al reunir 4.20 ETH y quema las llaves de liquidez (0x000000000000000000000000000000000000dEaD)." data-en="<strong>Our Shield:</strong> Automated Pons curve auto-migrating to Uniswap at 4.20 ETH and burning LP keys (0x000000000000000000000000000000000000dEaD)."><strong>Nuestro Escudo:</strong> Curva automatizada en Pons que migra sola a Uniswap al reunir 4.20 ETH y quema las llaves de liquidez (0x000000000000000000000000000000000000dEaD).</div>
+</div>
 
-    </main>
+<div class="radar-pair-card">
+<div class="radar-trap" data-translate data-es="3. La Trampa (Preventas Eternas y VIP): Webs cerradas donde el equipo se reparte el 50 % barato para venderlo encima de ti." data-en="3. The Trap (Endless & VIP Presales): Closed websites where insiders grab 50% cheap to dump onto you.">3. La Trampa (Preventas Eternas y VIP): Webs cerradas donde el equipo se reparte el 50 % barato para venderlo encima de ti.</div>
+<div class="radar-shield" data-translate data-es="<strong>Nuestro Escudo:</strong> 0 % para el equipo, 0 % preventa privada y 0 % listas blancas. Reglas iguales para todo el mundo." data-en="<strong>Our Shield:</strong> 0% team allocation, 0% private presale, and 0% whitelists. Equal rules for everyone."><strong>Nuestro Escudo:</strong> 0 % para el equipo, 0 % preventa privada y 0 % listas blancas. Reglas iguales para todo el mundo.</div>
+</div>
 
-    <!-- ÁREA DE NOTIFICACIONES FLOTANTES (TOASTS) -->
-    <div id="notification-area" class="notif-anchor"></div>
+<div class="radar-pair-card">
+<div class="radar-trap" data-translate data-es="4. La Trampa (Impresión Oculta / Mint): Contratos que fabrican millones de monedas nuevas de la nada." data-en="4. The Trap (Hidden Minting): Contracts printing millions of new coins out of thin air.">4. La Trampa (Impresión Oculta / Mint): Contratos que fabrican millones de monedas nuevas de la nada.</div>
+<div class="radar-shield" data-translate data-es="<strong>Nuestro Escudo:</strong> Suministro estrictamente fijo en 1,000,000,000 $THND sin función de emisión nueva." data-en="<strong>Our Shield:</strong> Strictly fixed supply of 1,000,000,000 $THND with zero minting function."><strong>Nuestro Escudo:</strong> Suministro estrictamente fijo en 1,000,000,000 $THND sin función de emisión nueva.</div>
+</div>
+
+<div class="radar-pair-card">
+<div class="radar-trap" data-translate data-es="5. La Trampa (Falsos Moderadores y Enlaces Clonados): Estafadores escribiendo por privado o pagando anuncios falsos." data-en="5. The Trap (Fake Mods & Cloned Links): Scammers DMing first or buying malicious search ads.">5. La Trampa (Falsos Moderadores y Enlaces Clonados): Estafadores escribiendo por privado o pagando anuncios falsos.</div>
+<div class="radar-shield" data-translate data-es="<strong>Nuestro Escudo:</strong> Jamás escribimos primero por privado ni pedimos claves. Operamos solo desde esta web y @LinguaMemeCoin en Binance Square." data-en="<strong>Our Shield:</strong> We never DM first or ask for keys. We operate strictly from this site and @LinguaMemeCoin on Binance Square."><strong>Nuestro Escudo:</strong> Jamás escribimos primero por privado ni pedimos claves. Operamos solo desde esta web y @LinguaMemeCoin en Binance Square.</div>
+</div>
+
+<a href="defensas.html" class="cta-primary-btn" data-translate data-es="🛡️ Explorar las Defensas: Guía Completa de los 100 Icebergs Reales →" data-en="🛡️ Explore Defenses: Full Guide to the 100 Real Icebergs →">🛡️ Explorar las Defensas: Guía Completa de los 100 Icebergs Reales →</a>
+</section>
+
+<section class="parchment-section">
+<h2 class="section-heading-parchment" data-translate data-es="7. LEYENDAS CRIPTO (HISTORIA REAL PARA NO REPETIR ERRORES)" data-en="7. CRYPTO LEGENDS (REAL HISTORY SO WE DO NOT REPEAT MISTAKES)">7. LEYENDAS CRIPTO (HISTORIA REAL PARA NO REPETIR ERRORES)</h2>
+<p class="section-lead-text" data-translate data-es="Mira estas lecciones reales del mercado antes de emocionarte con promesas:" data-en="Study these real market lessons before getting swept up in hype:">Mira estas lecciones reales del mercado antes de emocionarte con promesas:</p>
+
+<div class="grid-4-cols">
+<div class="legend-case-card">
+<div class="legend-avatar-box"><img src="assets/pepe-retrato.png" alt="PEPE" loading="lazy"></div>
+<h4>PEPE</h4>
+<ul class="legend-detail-list">
+<li data-translate data-es="<strong>El Dato:</strong> El famoso usuario que convirtió $27 en millones de dólares." data-en="<strong>The Fact:</strong> The famous wallet that turned $27 into millions of dollars."><strong>El Dato:</strong> El famoso usuario que convirtió $27 en millones de dólares.</li>
+<li data-translate data-es="<strong>El Acierto:</strong> Entró primero y supo aguantar la subida sin vender antes de tiempo." data-en="<strong>The Win:</strong> Entered early and held through the rally without selling prematurely."><strong>El Acierto:</strong> Entró primero y supo aguantar la subida sin vender antes de tiempo.</li>
+<li data-translate data-es="<strong>El Fallo Visual:</strong> Nadie te cuenta que el contrato tenía bloqueos (Blacklist) y sus fondos quedaron congelados al intentar cobrar. De nada sirve ver millones en pantalla si no puedes retirarlos." data-en="<strong>The Blind Spot:</strong> Nobody mentions the contract had a Blacklist and his funds were frozen when trying to cash out. Screen millions mean nothing if locked."><strong>El Fallo Visual:</strong> Nadie te cuenta que el contrato tenía bloqueos (Blacklist) y sus fondos quedaron congelados al intentar cobrar. De nada sirve ver millones en pantalla si no puedes retirarlos.</li>
+</ul>
+</div>
+
+<div class="legend-case-card">
+<div class="legend-avatar-box"><img src="assets/doge-retrato.png" alt="DOGECOIN" loading="lazy"></div>
+<h4>DOGECOIN</h4>
+<ul class="legend-detail-list">
+<li data-translate data-es="<strong>El Dato:</strong> La moneda del perrito que nació como una broma en 2013." data-en="<strong>The Fact:</strong> The Shiba Inu coin born as a joke in 2013."><strong>El Dato:</strong> La moneda del perrito que nació como una broma en 2013.</li>
+<li data-translate data-es="<strong>El Acierto:</strong> Creó la comunidad más fiel y libre de internet durante años." data-en="<strong>The Win:</strong> Built the most loyal, organic internet community for years."><strong>El Acierto:</strong> Creó la comunidad más fiel y libre de internet durante años.</li>
+<li data-translate data-es="<strong>El Fallo Visual:</strong> Su suministro es infinito (se imprimen millones nuevas cada día) y sus creadores vendieron todo en 2015. Si subió años después fue por tuits de un multimillonario, no porque su matemática fuera escasa." data-en="<strong>The Blind Spot:</strong> Supply is infinite (millions printed daily) and founders sold out in 2015. Its later rally came from billionaire tweets, not scarce token math."><strong>El Fallo Visual:</strong> Su suministro es infinito (se imprimen millones nuevas cada día) y sus creadores vendieron todo en 2015. Si subió años después fue por tuits de un multimillonario, no porque su matemática fuera escasa.</li>
+</ul>
+</div>
+
+<div class="legend-case-card">
+<div class="legend-avatar-box"><img src="assets/pengu-retrato.png" alt="PENGU" loading="lazy"></div>
+<h4>PENGU</h4>
+<ul class="legend-detail-list">
+<li data-translate data-es="<strong>El Dato:</strong> El token de los pingüinos que regaló millones a su comunidad." data-en="<strong>The Fact:</strong> The penguin token that airdropped millions to its community."><strong>El Dato:</strong> El token de los pingüinos que regaló millones a su comunidad.</li>
+<li data-translate data-es="<strong>El Acierto:</strong> Premió a quienes apoyaron su colección digital desde el inicio." data-en="<strong>The Win:</strong> Rewarded early supporters of its digital collectible ecosystem."><strong>El Acierto:</strong> Premió a quienes apoyaron su colección digital desde el inicio.</li> 
+<li data-translate data-es="<strong>El Fallo Visual:</strong> Quienes compraron tarde en el estreno por FOMO pagaron precios inflados mientras los que recibieron monedas gratis vendían encima. Entrar por moda suele convertirte en la salida de otros." data-en="<strong>The Blind Spot:</strong> Latecomers who bought at launch out of FOMO paid inflated prices while free airdrop recipients dumped on them. Chasing hype turns you into exit liquidity."><strong>El Fallo Visual:</strong> Quienes compraron tarde en el estreno por FOMO pagaron precios inflados mientras los que recibieron monedas gratis vendían encima. Entrar por moda suele convertirte en la salida de otros.</li>
+</ul>
+</div>
+
+<div class="legend-case-card">
+<div class="legend-avatar-box"><img src="assets/niulai-retrato.png" alt="NIU LAI" loading="lazy"></div>
+<h4>NIU LAI</h4>
+<ul class="legend-detail-list">
+<li data-translate data-es="<strong>El Dato:</strong> Un token reciente que prometía revolución y multiplicaciones rápidas." data-en="<strong>The Fact:</strong> A recent token promising revolution and rapid multipliers."><strong>El Dato:</strong> Un token reciente que prometía revolución y multiplicaciones rápidas.</li>
+<li data-translate data-es="<strong>El Acierto:</strong> Supo mover muy bien el marketing en redes sociales en poco tiempo." data-en="<strong>The Win:</strong> Executed aggressive social media marketing in a short time."><strong>El Acierto:</strong> Supo mover muy bien el marketing en redes sociales en poco tiempo.</li>
+<li data-translate data-es="<strong>El Fallo Visual:</strong> El ruido en redes no respalda un precio. Cuando se acabó la publicidad pagada, no había base real que sostuviera el mercado y la caída fue inevitable." data-en="<strong>The Blind Spot:</strong> Social media noise cannot back a price. Once paid ads stopped, no real foundation supported the market and the crash was inevitable."><strong>El Fallo Visual:</strong> El ruido en redes no respalda un precio. Cuando se acabó la publicidad pagada, no había base real que sostuviera el mercado y la caída fue inevitable.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="dark-naval-section">
+<h2 class="section-heading-dark" data-translate data-es="8. LAS 7 TORMENTAS OPERATIVAS (ADVERTENCIAS RÁPIDAS ANTES DE TOCAR UN BOTÓN)" data-en="8. THE 7 OPERATIONAL STORMS (QUICK WARNINGS BEFORE TOUCHING ANY BUTTON)">8. LAS 7 TORMENTAS OPERATIVAS (ADVERTENCIAS RÁPIDAS ANTES DE TOCAR UN BOTÓN)</h2>
+<ul class="spec-list">
+<li data-translate data-es="<strong>1. Nunca operes en modo 'Max' (100 %):</strong> Si conviertes todo tu ETH en tokens, te quedarás sin combustible (gas) para vender o mover tus monedas después." data-en="<strong>1. Never trade in 'Max' (100%) mode:</strong> Converting all your ETH into tokens leaves zero gas to sell or move your coins later."><strong>1. Nunca operes en modo 'Max' (100 %):</strong> Si conviertes todo tu ETH en tokens, te quedarás sin combustible (gas) para vender o mover tus monedas después.</li>
+<li data-translate data-es="<strong>2. Cuida el Slippage en Pons:</strong> Usa 4 % manual. Si lo dejas en 20 % o más, los bots automáticos (MEV) te cobrarán mucho más caro en un milisegundo." data-en="<strong>2. Watch Slippage on Pons:</strong> Set 4% manually. Leaving it at 20%+ lets MEV bots overcharge you in a millisecond."><strong>2. Cuida el Slippage en Pons:</strong> Usa 4 % manual. Si lo dejas en 20 % o más, los bots automáticos (MEV) te cobrarán mucho más caro en un milisegundo.</li>
+<li data-translate data-es="<strong>3. Revisa siempre tu equipo y conexión:</strong> No confirmes transacciones con batería baja, señal inestable o pantalla táctil fallando." data-en="<strong>3. Check your device and connection:</strong> Never confirm transactions with low battery, unstable signal, or a glitching touchscreen."><strong>3. Revisa siempre tu equipo y conexión:</strong> No confirmes transacciones con batería baja, señal inestable o pantalla táctil fallando.</li>
+<li data-translate data-es="<strong>4. Cero redes WiFi públicas:</strong> Usa tus datos móviles personales o tu red privada de confianza para operar billeteras." data-en="<strong>4. Zero public WiFi networks:</strong> Use personal cellular data or a trusted private network to operate wallets."><strong>4. Cero redes WiFi públicas:</strong> Usa tus datos móviles personales o tu red privada de confianza para operar billeteras.</li>
+<li data-translate data-es="<strong>5. No pulses 'Confirmar' varias veces seguidas:</strong> Si la red tarda un momento, consulta primero tu historial en https://blockscout.com o robin.etherscan.io antes de repetir." data-en="<strong>5. Never tap 'Confirm' repeatedly:</strong> If the network takes a moment, check your history on https://blockscout.com or robin.etherscan.io before retrying."><strong>5. No pulses 'Confirmar' varias veces seguidas:</strong> Si la red tarda un momento, consulta primero tu historial en https://blockscout.com o robin.etherscan.io antes de repetir.</li>
+<li data-translate data-es="<strong>6. Guarda tus 12 palabras solo en papel físico:</strong> Jamás en capturas de pantalla, correos ni notas en la nube." data-en="<strong>6. Store your 12 words strictly on physical paper:</strong> Never in screenshots, emails, or cloud notes."><strong>6. Guarda tus 12 palabras solo en papel físico:</strong> Jamás en capturas de pantalla, correos ni notas en la nube.</li>
+<li data-translate data-es="<strong>7. Usa una billetera desechable (Burner) con centavos:</strong> Nunca conectes tu bóveda principal de ahorros a aplicaciones nuevas." data-en="<strong>7. Use a penny-funded Burner wallet:</strong> Never connect your main savings vault to unfamiliar apps."><strong>7. Usa una billetera desechable (Burner) con centavos:</strong> Nunca conectes tu bóveda principal de ahorros a aplicaciones nuevas.</li>
+</ul>
+<button type="button" class="cta-primary-btn" data-construction="La Taberna / The Tavern" data-translate data-es="🍺 Ir a La Taberna: Aprende Paso a Paso Cómo Configurar y Operar (Próximamente) →" data-en="🍺 Go to The Tavern: Learn Step by Step How to Set Up and Trade (Coming Soon) →">🍺 Ir a La Taberna: Aprende Paso a Paso Cómo Configurar y Operar (Próximamente) →</button>
+</section>
+
+<footer class="legal-footer-section">
+<h3 data-translate data-es="9. CANALES OFICIALES ABIERTOS Y AVISO LEGAL" data-en="9. OPEN OFFICIAL CHANNELS & LEGAL DISCLAIMER">9. CANALES OFICIALES ABIERTOS Y AVISO LEGAL</h3>
+<ul>
+<li data-translate data-es="<strong>Binance Square (La Clínica — Canal Social Activo):</strong> @LinguaMemeCoin (https://binance.com)" data-en="<strong>Binance Square (The Clinic — Active Social Channel):</strong> @LinguaMemeCoin (https://binance.com)"><strong>Binance Square (La Clínica — Canal Social Activo):</strong> @LinguaMemeCoin (https://binance.com)</li>
+<li data-translate data-es="<strong>Farcaster (El Boticario):</strong> Próximamente (se anunciará primero aquí; desconfía de cuentas no listadas en esta web)." data-en="<strong>Farcaster (The Apothecary):</strong> Coming soon (will be announced here first; distrust accounts not listed on this site)."><strong>Farcaster (El Boticario):</strong> Próximamente (se anunciará primero aquí; desconfía de cuentas no listadas en esta web).</li>
+<li data-translate data-es="<strong>Curva Oficial en Pons Family:</strong> https://ponsfamily.com" data-en="<strong>Official Curve on Pons Family:</strong> https://ponsfamily.com"><strong>Curva Oficial en Pons Family:</strong> https://ponsfamily.com</li>
+<li data-translate data-es="<strong>Exploradores Oficiales (Robinhood Chain — ID 4663):</strong> https://blockscout.com · https://etherscan.io" data-en="<strong>Official Explorers (Robinhood Chain — ID 4663):</strong> https://blockscout.com · https://etherscan.io"><strong>Exploradores Oficiales (Robinhood Chain — ID 4663):</strong> https://blockscout.com · https://etherscan.io</li>
+<li data-translate data-es="<strong>Documentación Abierta:</strong> README.md en GitHub (https://github.com)" data-en="<strong>Open Documentation:</strong> README.md on GitHub (https://github.com)"><strong>Documentación Abierta:</strong> README.md en GitHub (https://github.com)</li>
+<li data-translate data-es="<strong>Fines Educativos:</strong> Todo el contenido de este sitio web y de nuestro canal en Binance Square tiene fines 100 % informativos y de práctica técnica. No constituye asesoría financiera, legal ni fiscal, ni representa una oferta de inversión o promesa de rentabilidad." data-en="<strong>Educational Purpose:</strong> All content on this website and our Binance Square channel is 100% informational and for technical practice. It does not constitute financial, legal, or tax advice, nor an investment offer or profit guarantee."><strong>Fines Educativos:</strong> Todo el contenido de este sitio web y de nuestro canal en Binance Square tiene fines 100 % informativos y de práctica técnica. No constituye asesoría financiera, legal ni fiscal, ni representa una oferta de inversión o promesa de rentabilidad.</li> 
+<li data-translate data-es="<strong>Riesgo de Mercado e Irreversibilidad:</strong> Los activos digitales y las memecoins conllevan riesgo extremo de volatilidad y pérdida total de capital. Todas las transacciones en la blockchain son definitivas e irreversibles y ocurren bajo la exclusiva responsabilidad y custodia del usuario." data-en="<strong>Market Risk & Irreversibility:</strong> Digital assets and memecoins carry extreme volatility risk and total capital loss. All blockchain transactions are final and irreversible under the user's sole responsibility and custody."><strong>Riesgo de Mercado e Irreversibilidad:</strong> Los activos digitales y las memecoins conllevan riesgo extremo de volatilidad y pérdida total de capital. Todas las transacciones en la blockchain son definitivas e irreversibles y ocurren bajo la exclusiva responsabilidad y custodia del usuario.</li>
+<li data-translate data-es="<strong>Fallas Técnicas y Terceros:</strong> Project Lingua no se hace responsable por fallos técnicos, descarga de batería, cortes de energía o internet, defectos físicos en los dispositivos del usuario ni por vulnerabilidades o interrupciones en billeteras, puentes, navegadores o plataformas externas." data-en="<strong>Technical Failures & Third Parties:</strong> Project Lingua is not responsible for technical failures, battery drain, power or internet outages, physical defects in user devices, or vulnerabilities and downtime in external wallets, bridges, browsers, or platforms."><strong>Fallas Técnicas y Terceros:</strong> Project Lingua no se hace responsable por fallos técnicos, descarga de batería, cortes de energía o internet, defectos físicos en los dispositivos del usuario ni por vulnerabilidades o interrupciones en billeteras, puentes, navegadores o plataformas externas.</li>
+<li data-translate data-es="<strong>Independencia y Cumplimiento Local:</strong> Iniciativa comunitaria independiente sin afiliación ni respaldo de Robinhood Markets, Inc., Pons Labs, LLC ni Uniswap Labs. Cada usuario es responsable de cumplir las leyes vigentes en su jurisdicción antes de interactuar con herramientas descentralizadas." data-en="<strong>Independence & Local Compliance:</strong> Independent community initiative with no affiliation or endorsement from Robinhood Markets, Inc., Pons Labs, LLC, or Uniswap Labs. Users are responsible for complying with local laws in their jurisdiction."><strong>Independencia y Cumplimiento Local:</strong> Iniciativa comunitaria independiente sin afiliación ni respaldo de Robinhood Markets, Inc., Pons Labs, LLC ni Uniswap Labs. Cada usuario es responsable de cumplir las leyes vigentes en su jurisdicción antes de interactuar con herramientas descentralizadas.</li>
+</ul>
+<div class="footer-timestamp" data-translate data-es="Actualizado a 14 de diciembre de 2026 — Tender Parakeet ($THND) · Project Lingua" data-en="Updated December 14, 2026 — Tender Parakeet ($THND) · Project Lingua">Actualizado a 14 de diciembre de 2026 — Tender Parakeet ($THND) · Project Lingua</div>
+</footer>
+
+<div class="mural-final-wrapper">
+<img src="assets/rivales-pericos.png" alt="Mural Oficial Tender Parakeet — Project Lingua" loading="lazy">
+</div>
+
+</main>
+
+<div id="notification-area" class="notif-anchor"></div>
 
 </body>
 </html>
