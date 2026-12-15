@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defensas de Altamar — Guía de Supervivencia y 100 Icebergs Reales | Project Lingua</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- CABECERA UNIFICADA -->
+    <header class="header-container">
+        <!-- Fila 1: Herramientas Profesionales y Enlaces Oficiales -->
+        <nav class="nav-tools-bar" aria-label="Herramientas oficiales">
+            <div class="tools-group-left">
+                <a href="https://robinhoodchain.blockscout.com" target="_blank" rel="noopener noreferrer" class="tool-btn cyan-glow" data-translate data-es="🔭 El Periscopio (Blockscout)" data-en="🔭 The Periscope (Blockscout)">🔭 El Periscopio (Blockscout)</a>
+                <a href="https://robin.etherscan.io" target="_blank" rel="noopener noreferrer" class="tool-btn cyan-glow" data-translate data-es="🔍 RobinScan" data-en="🔍 RobinScan">🔍 RobinScan</a>
+                <a href="https://ponsfamily.com" target="_blank" rel="noopener noreferrer" class="tool-btn green-led" data-translate data-es="🧪 Curva Oficial (Pons)" data-en="🧪 Official Curve (Pons)">🧪 Curva Oficial (Pons) <span class="led"></span></a>
+                <a href="https://app.uniswap.org" target="_blank" rel="noopener noreferrer" class="tool-btn uniswap-pink" data-translate data-es="🦄 Uniswap" data-en="🦄 Uniswap">🦄 Uniswap</a>
+            </div>
+            <div class="tools-group-right">
+                <a href="https://www.binance.com/en/square/profile/linguamemecoin" target="_blank" rel="noopener noreferrer" class="tool-btn binance-yellow" data-translate data-es="🩺 La Clínica (@LinguaMemeCoin)" data-en="🩺 The Clinic (@LinguaMemeCoin)">🩺 La Clínica (@LinguaMemeCoin)</a>
+                <button type="button" class="tool-btn soon-badge" id="btn-farcaster-soon" data-translate data-es="⚗️ El Boticario (Próximamente)" data-en="⚗️ The Apothecary (Coming Soon)">⚗️ El Boticario (Próximamente)</button>
+                <a href="https://github.com/linguamemecoin/Tender-Parakeet/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="tool-btn gold-outline">📜 README.md</a>
+                <button type="button" class="tool-btn language-toggle-btn" id="lang-switcher">🌐 <span id="lang-label">ES</span></button>
+            </div>
+        </nav>
+
+        <!-- Aviso de Traducción Automática -->
+        <div class="translation-notice-bar" id="translation-notice">
+            Originally written in Spanish · Automated English translation (please report any translation error via Binance Square @LinguaMemeCoin).
+        </div>
+
+        <!-- Fila 2: Banner Identitario -->
+        <div class="nav-project-banner">
+            <div class="banner-logo-container border-esmeralda">
+                <img src="assets/tender-emblema.png" alt="Logo Oficial Tender Parakeet" class="project-logo-hd">
+            </div>
+            <div class="banner-text-center">
+                <h1 data-translate data-es="DEFENSAS DE ALTAMAR ($THND)" data-en="HIGH SEAS DEFENSES ($THND)">DEFENSAS DE ALTAMAR ($THND)</h1>
+                <div class="banner-subtitle-tag" data-translate data-es="GUÍA PRÁCTICA DE SUPERVIVENCIA Y 100 ICEBERGS REALES · PROJECT LINGUA" data-en="PRACTICAL SURVIVAL GUIDE & 100 REAL ICEBERGS · PROJECT LINGUA">GUÍA PRÁCTICA DE SUPERVIVENCIA Y 100 ICEBERGS REALES · PROJECT LINGUA</div>
+            </div>
+            <div class="banner-logo-container border-cyan">
+                <img src="assets/lingua-capitan.png" alt="Logo Oficial Project Lingua" class="project-logo-hd">
+            </div>
+        </div>
+
+        <!-- Fila 3: Navegación Principal (6 Secciones) -->
+        <nav class="main-sections-nav" aria-label="Secciones principales">
+            <a href="index.html" class="section-nav-link" data-translate data-es="🏠 Inicio" data-en="🏠 Home">🏠 Inicio</a>
+            <a href="tesoro.html" class="section-nav-link" data-translate data-es="💎 El Tesoro" data-en="💎 The Treasure">💎 El Tesoro</a>
+            <button type="button" class="section-nav-link construction" data-construction="La Taberna" data-translate data-es="🍺 La Taberna (En Construcción)" data-en="🍺 The Tavern (Under Construction)">🍺 La Taberna (En Construcción)</button>
+            <a href="defensas.html" class="section-nav-link active" data-translate data-es="🛡️ Defensas" data-en="🛡️ Defenses">🛡️ Defensas</a>
+            <button type="button" class="section-nav-link construction" data-construction="Cartografía" data-translate data-es="🗺️ Cartografía (En Construcción)" data-en="🗺️ Cartography (Under Construction)">🗺️ Cartografía (En Construcción)</button>
+            <button type="button" class="section-nav-link construction" data-construction="Minijuegos" data-translate data-es="🎮 Minijuegos (En Construcción)" data-en="🎮 Minigames (Under Construction)">🎮 Minijuegos (En Construcción)</button>
+        </nav>
+    </header>
+
+    <!-- CUERPO PRINCIPAL -->
+    <main class="ocean-container">
+
+        <!-- SECCIÓN A: 5 PREGUNTAS REALES ANTES DE OPERAR -->
+        <section class="parchment-section">
+            <h2 class="section-heading-parchment" data-translate data-es="SECCIÓN A: 5 PREGUNTAS REALES ANTES DE OPERAR (EJEMPLOS PRÁCTICOS)" data-en="SECTION A: 5 REAL QUESTIONS BEFORE OPERATING (PRACTICAL EXAMPLES)">SECCIÓN A: 5 PREGUNTAS REALES ANTES DE OPERAR (EJEMPLOS PRÁCTICOS)</h2>
+            <p class="section-lead-text" data-translate data-es="Respuestas directas y verificables antes de interactuar con cualquier contrato o mercado:" data-en="Direct, verifiable answers before interacting with any contract or market:">Respuestas directas y verificables antes de interactuar con cualquier contrato o mercado:</p>
+
+            <div class="accordion-stack">
+                <div class="accordion-card open">
+                    <div class="accordion-header"><span class="accordion-header-left"><span>1.</span><span data-translate data-es="¿Puedo vender mis tokens $THND en cualquier momento o están bloqueados?" data-en="Can I sell my $THND tokens at any time or are they locked?">¿Puedo vender mis tokens $THND en cualquier momento o están bloqueados?</span></span><span class="accordion-chevron">▼</span></div>
+                    <div class="accordion-body" style="max-height: 500px;"><div class="accordion-content-inner" data-translate data-es="La respuesta real: Puedes comprar y vender en cualquier segundo sin bloqueos, plazos mínimos ni fechas de espera. Mientras el token está en la curva de Pons, vendes directamente contra la liquidez acumulada en el contrato; y cuando se gradúe a Uniswap, operas en el mercado abierto. Solo recuerda ajustar el deslizamiento (slippage) manualmente al 4 % en Pons." data-en="The real answer: You can buy and sell at any second with zero lockups, minimum holding periods, or waiting dates. While the token is on the Pons bonding curve, you sell directly against the liquidity accumulated in the contract; once it graduates to Uniswap, you trade on the open market. Just remember to set slippage manually to 4% on Pons."><strong>La respuesta real:</strong> Puedes comprar y vender en cualquier segundo sin bloqueos, plazos mínimos ni fechas de espera. Mientras el token está en la curva de Pons, vendes directamente contra la liquidez acumulada en el contrato; y cuando se gradúe a Uniswap, operas en el mercado abierto. Solo recuerda ajustar el deslizamiento (slippage) manualmente al 4 % en Pons.</div></div>
+                </div>
+
+                <div class="accordion-card">
+                    <div class="accordion-header"><span class="accordion-header-left"><span>2.</span><span data-translate data-es="¿Cómo compruebo yo mismo que la liquidez se bloqueará en Uniswap al llegar a 4.20 ETH?" data-en="How do I verify myself that liquidity will lock on Uniswap upon reaching 4.20 ETH?">¿Cómo compruebo yo mismo que la liquidez se bloqueará en Uniswap al llegar a 4.20 ETH?</span></span><span class="accordion-chevron">▼</span></div>
+                    <div class="accordion-body"><div class="accordion-content-inner" data-translate data-es="La respuesta real: No tienes que creerle a nadie: esa regla está escrita directamente en el código público del contrato de la curva en Pons (0x16c8fecc95df7763cea648a40aa94e503e26b2d8), auditable por cualquiera en robinhoodchain.blockscout.com y robin.etherscan.io. Al alcanzarse esa meta exacta, el contrato ejecuta la migración y quema las llaves de liquidez (0x000000000000000000000000000000000000dEaD) de forma automática sin intervención humana." data-en="The real answer: You do not have to take anyone's word for it: that rule is hardcoded directly into the public Pons curve contract (0x16c8fecc95df7763cea648a40aa94e503e26b2d8), auditable by anyone on robinhoodchain.blockscout.com and robin.etherscan.io. Once that exact goal is reached, the contract executes migration and burns liquidity keys (0x000000000000000000000000000000000000dEaD) automatically with zero human intervention."><strong>La respuesta real:</strong> No tienes que creerle a nadie: esa regla está escrita directamente en el código público del contrato de la curva en Pons (<code>0x16c8fecc95df7763cea648a40aa94e503e26b2d8</code>), auditable por cualquiera en <a href="https://robinhoodchain.blockscout.com/address/0x16c8fecc95df7763cea648a40aa94e503e26b2d8" target="_blank" rel="noopener noreferrer">robinhoodchain.blockscout.com</a> y <a href="https://robin.etherscan.io/address/0x16c8fecc95df7763cea648a40aa94e503e26b2d8" target="_blank" rel="noopener noreferrer">robin.etherscan.io</a>. Al alcanzarse esa meta exacta, el contrato ejecuta la migración y quema las llaves de liquidez (<code>0x000000000000000000000000000000000000dEaD</code>) de forma automática sin intervención humana.</div></div>
+                </div>
+
+                <div class="accordion-card">
+                    <div class="accordion-header"><span class="accordion-header-left"><span>3.</span><span data-translate data-es="¿Qué pasa si la curva nunca llega a llenarse al 100 % (4.20 ETH)?" data-en="What happens if the curve never fills 100% (4.20 ETH)?">¿Qué pasa si la curva nunca llega a llenarse al 100 % (4.20 ETH)?</span></span><span class="accordion-chevron">▼</span></div>
+                    <div class="accordion-body"><div class="accordion-content-inner" data-translate data-es="La respuesta real: Absolutamente nada malo. No tenemos prisa ni forzamos el llenado con compras falsas. Mientras tanto, la curva sigue funcionando como un mercado abierto y un taller práctico de centavos en Robinhood Chain donde cualquiera puede entrar, practicar y salir libremente cuando quiera." data-en="The real answer: Absolutely nothing bad. We are in no rush and never force it to fill with fake buys. Meanwhile, the curve continues operating as an open market and a penny-cost practical workshop on Robinhood Chain where anyone can enter, practice, and exit freely whenever they wish."><strong>La respuesta real:</strong> Absolutamente nada malo. No tenemos prisa ni forzamos el llenado con compras falsas. Mientras tanto, la curva sigue funcionando como un mercado abierto y un taller práctico de centavos en Robinhood Chain donde cualquiera puede entrar, practicar y salir libremente cuando quiera.</div></div>
+                </div>
+
+                <div class="accordion-card">
+                    <div class="accordion-header"><span class="accordion-header-left"><span>4.</span><span data-translate data-es="¿Cómo sé si una cuenta en Binance Square o Farcaster es realmente de Project Lingua?" data-en="How do I know if an account on Binance Square or Farcaster truly belongs to Project Lingua?">¿Cómo sé si una cuenta en Binance Square o Farcaster es realmente de Project Lingua?</span></span><span class="accordion-chevron">▼</span></div>
+                    <div class="accordion-body"><div class="accordion-content-inner" data-translate data-es="La respuesta real: Entra únicamente desde los enlaces publicados en este sitio web oficial. Hoy nuestro único canal social activo es Binance Square (@LinguaMemeCoin); Farcaster se anunciará primero aquí cuando se habilite. Recuerda siempre: jamás te escribiremos primero por mensaje privado ni te pediremos claves o dinero." data-en="The real answer: Enter strictly through the links published on this official website. Today our sole active social channel is Binance Square (@LinguaMemeCoin); Farcaster will be announced here first when enabled. Always remember: we will never message you first via DM or ask for keys or money."><strong>La respuesta real:</strong> Entra únicamente desde los enlaces publicados en este sitio web oficial. Hoy nuestro único canal social activo es Binance Square (<code>@LinguaMemeCoin</code>); Farcaster se anunciará primero aquí cuando se habilite. Recuerda siempre: jamás te escribiremos primero por mensaje privado ni te pediremos claves o dinero.</div></div>
+                </div>
+
+                <div class="accordion-card">
+                    <div class="accordion-header"><span class="accordion-header-left"><span>5.</span><span data-translate data-es="Si envío fondos por la red equivocada o pierdo mis 12 palabras, ¿el equipo puede recuperar mi dinero?" data-en="If I send funds on the wrong network or lose my 12 words, can the team recover my money?">Si envío fondos por la red equivocada o pierdo mis 12 palabras, ¿el equipo puede recuperar mi dinero?</span></span><span class="accordion-chevron">▼</span></div>
+                    <div class="accordion-body"><div class="accordion-content-inner" data-translate data-es="La respuesta real: No. Al ser un entorno descentralizado 100 % no custodial, nadie en el mundo puede revertir una transacción confirmada ni restaurar una billetera sin su frase semilla escrita en papel. Por eso insistimos siempre en hacer primero una prueba con unos pocos centavos antes de mover cualquier cantidad mayor." data-en="The real answer: No. Because this is a 100% non-custodial decentralized environment, nobody in the world can reverse a confirmed transaction or restore a wallet without its seed phrase written on paper. That is why we always insist on running a test with just a few pennies first before moving any larger amount."><strong>La respuesta real:</strong> No. Al ser un entorno descentralizado 100 % no custodial, nadie en el mundo puede revertir una transacción confirmada ni restaurar una billetera sin su frase semilla escrita en papel. Por eso insistimos siempre en hacer primero una prueba con unos pocos centavos antes de mover cualquier cantidad mayor.</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN B: ENCICLOPEDIA DE 100 ICEBERGS REALES CON BUSCADOR -->
+        <section class="parchment-section">
+            <h2 class="section-heading-parchment" data-translate data-es="SECCIÓN B: ICEBERG A LA VISTA — 100 CASOS REALES COMPROBADOS (01 AL 100)" data-en="SECTION B: ICEBERG AHEAD — 100 PROVEN REAL-WORLD CASES (01 TO 100)">SECCIÓN B: ICEBERG A LA VISTA — 100 CASOS REALES COMPROBADOS (01 AL 100)</h2>
+            <p class="section-lead-text" data-translate data-es="Usa el buscador o filtra por categoría para encontrar al instante cualquier trampa externa o error operativo (por ejemplo: billetera, slippage, honeypot, WiFi, permit, puente). Haz clic en cada caso para desplegar su análisis completo:" data-en="Use the search bar or filter by category to instantly find any external trap or user mistake (e.g., wallet, slippage, honeypot, WiFi, permit, bridge). Click each case to expand its full breakdown:">Usa el buscador o filtra por categoría para encontrar al instante cualquier trampa externa o error operativo (por ejemplo: <em>billetera, slippage, honeypot, WiFi, permit, puente</em>). Haz clic en cada caso para desplegar su análisis completo:</p>
+
+            <!-- Buscador y Filtros por Bloque -->
+            <div class="search-filter-panel">
+                <div class="search-input-wrapper">
+                    <span class="search-icon-prefix">🔎</span>
+                    <input type="text" id="iceberg-search-input" class="iceberg-search-input" placeholder="Buscar por palabra clave (ej. billetera, slippage, honeypot, WiFi, 12 palabras)..." aria-label="Buscar en los 100 Icebergs">
+                </div>
+
+                <div class="filter-chips-row" id="iceberg-filter-chips">
+                    <button type="button" class="filter-chip-btn active" data-block="all" data-translate data-es="Todos (100)" data-en="All (100)">Todos (100)</button>
+                    <button type="button" class="filter-chip-btn" data-block="1" data-translate data-es="1. Contratos (01–10)" data-en="1. Contracts (01–10)">1. Contratos (01–10)</button>
+                    <button type="button" class="filter-chip-btn" data-block="2" data-translate data-es="2. Liquidez (11–20)" data-en="2. Liquidity (11–20)">2. Liquidez (11–20)</button>
+                    <button type="button" class="filter-chip-btn" data-block="3" data-translate data-es="3. Preventas (21–30)" data-en="3. Presales (21–30)">3. Preventas (21–30)</button>
+                    <button type="button" class="filter-chip-btn" data-block="4" data-translate data-es="4. Firmas y Billetera (31–40)" data-en="4. Signatures & Wallet (31–40)">4. Firmas y Billetera (31–40)</button>
+                    <button type="button" class="filter-chip-btn" data-block="5" data-translate data-es="5. Redes e IA (41–50)" data-en="5. Social & AI (41–50)">5. Redes e IA (41–50)</button>
+                    <button type="button" class="filter-chip-btn" data-block="6" data-translate data-es="6. Exchanges Falsos (51–60)" data-en="6. Fake Exchanges (51–60)">6. Exchanges Falsos (51–60)</button>
+                    <button type="button" class="filter-chip-btn" data-block="7" data-translate data-es="7. Puentes y Redes (61–70)" data-en="7. Bridges & Networks (61–70)">7. Puentes y Redes (61–70)</button>
+                    <button type="button" class="filter-chip-btn" data-block="8" data-translate data-es="8. NFTs y Juegos (71–80)" data-en="8. NFTs & Games (71–80)">8. NFTs y Juegos (71–80)</button>
+                    <button type="button" class="filter-chip-btn" data-block="9" data-translate data-es="9. Seguridad Física (81–90)" data-en="9. Physical Security (81–90)">9. Seguridad Física (81–90)</button>
+                    <button type="button" class="filter-chip-btn" data-block="10" data-translate data-es="10. Psicología y FOMO (91–100)" data-en="10. Psychology & FOMO (91–100)">10. Psicología y FOMO (91–100)</button>
+                </div>
+
+                <div class="search-results-counter" id="iceberg-results-counter">Mostrando 100 de 100 casos comprobados</div>
+            </div>
+
+            <!-- Contenedor Dinámico de los 100 Icebergs -->
+            <div class="accordion-stack" id="icebergs-100-container"></div>
+        </section>
+
+        <!-- SECCIÓN C: PROTOCOLO DE PRIMEROS AUXILIOS -->
+        <section class="parchment-section">
+            <div class="first-aid-box">
+                <h3 data-translate data-es="SECCIÓN C: PROTOCOLO DE PRIMEROS AUXILIOS (¿QUÉ HACER SI YA CAÍSTE?)" data-en="SECTION C: FIRST AID PROTOCOL (WHAT TO DO IF YOU ALREADY FELL FOR A TRAP?)">SECCIÓN C: PROTOCOLO DE PRIMEROS AUXILIOS (¿QUÉ HACER SI YA CAÍSTE?)</h3>
+                <p style="margin-bottom: 12px; font-weight: 600;" data-translate data-es="Si sospechas que firmaste un enlace malicioso o interactuaste con un contrato peligroso, actúa en este orden exacto sin entrar en pánico:" data-en="If you suspect you signed a malicious link or interacted with a dangerous contract, act in this exact order without panicking:">Si sospechas que firmaste un enlace malicioso o interactuaste con un contrato peligroso, actúa en este orden exacto sin entrar en pánico:</p>
+                <ol style="padding-left: 20px; display: flex; flex-direction: column; gap: 10px; line-height: 1.65;">
+                    <li data-translate data-es="1. No envíes más dinero para 'rescatar' o 'desbloquear' nada: Jamás pagues supuestos impuestos ni comisiones externas para liberar fondos atrapados." data-en="1. Do not send more money to 'rescue' or 'unlock' anything: Never pay fake taxes or external fees to release trapped funds."><strong>No envíes más dinero para "rescatar" o "desbloquear" nada:</strong> Jamás pagues supuestos impuestos ni comisiones externas para liberar fondos atrapados.</li>
+                    <li data-translate data-es="2. Revoca los permisos activos de inmediato: Entra a una herramienta oficial de revocación de permisos (como Revoke.cash o el verificador del explorador) y cancela todas las aprobaciones recientes." data-en="2. Revoke active permissions immediately: Open an official permission revocation tool (such as Revoke.cash or the block explorer's approval checker) and cancel all recent approvals."><strong>Revoca los permisos activos de inmediato:</strong> Entra a una herramienta oficial de revocación de permisos (como <a href="https://revoke.cash" target="_blank" rel="noopener noreferrer">Revoke.cash</a> o el verificador del explorador) y cancela todas las aprobaciones recientes.</li>
+                    <li data-translate data-es="3. Crea una billetera nueva desde cero y mueve lo que quede: Genera una billetera completamente nueva con otras 12 palabras en papel y transfiere allí cualquier activo sano que aún permanezca en la cuenta afectada." data-en="3. Create a brand-new wallet from scratch and move remaining assets: Generate a completely new wallet with fresh 12 words written on paper and transfer any healthy assets still remaining in the compromised account."><strong>Crea una billetera nueva desde cero y mueve lo que quede:</strong> Genera una billetera completamente nueva con otras 12 palabras en papel y transfiere allí cualquier activo sano que aún permanezca en la cuenta afectada.</li>
+                    <li data-translate data-es="4. Guarda los enlaces y direcciones como prueba educativa: Reporta el contrato o dominio malicioso para advertir a otros miembros de la comunidad y evitar que alguien más caiga." data-en="4. Save the links and addresses as educational evidence: Report the malicious contract or domain to warn other community members so nobody else falls for it."><strong>Guarda los enlaces y direcciones como prueba educativa:</strong> Reporta el contrato o dominio malicioso para advertir a otros miembros de la comunidad y evitar que alguien más caiga.</li>
+                </ol>
+
+                <button type="button" class="cta-primary-btn" data-construction="La Taberna" data-translate data-es="🍺 Ir a La Taberna — Aprende a operar paso a paso con seguridad (Próximamente)" data-en="🍺 Go to The Tavern — Learn to operate step by step safely (Coming Soon)">🍺 Ir a La Taberna — Aprende a operar paso a paso con seguridad (Próximamente)</button>
+            </div>
+        </section>
+
+        <!-- SECCIÓN D: CANALES OFICIALES Y AVISO LEGAL -->
+        <footer class="legal-footer-section">
+            <h3 data-translate data-es="Canales Oficiales Abiertos y Aviso Legal" data-en="Open Official Channels & Legal Disclaimer">Canales Oficiales Abiertos y Aviso Legal</h3>
+            <ul>
+                <li><strong data-translate data-es="Binance Square (La Clínica — Canal Social Activo):" data-en="Binance Square (The Clinic — Active Social Channel):">Binance Square (La Clínica — Canal Social Activo):</strong> <a href="https://www.binance.com/en/square/profile/linguamemecoin" target="_blank" rel="noopener noreferrer" class="explorer-mini-link">@LinguaMemeCoin (https://www.binance.com/en/square/profile/linguamemecoin)</a></li>
+                <li><strong data-translate data-es="Farcaster (El Boticario):" data-en="Farcaster (The Apothecary):">Farcaster (El Boticario):</strong> <span data-translate data-es="Próximamente (se anunciará primero aquí; desconfía de cuentas no listadas en esta web)." data-en="Coming soon (will be announced here first; distrust accounts not listed on this site).">Próximamente (se anunciará primero aquí; desconfía de cuentas no listadas en esta web).</span></li>
+                <li><strong data-translate data-es="Curva Oficial en Pons Family:" data-en="Official Curve on Pons Family:">Curva Oficial en Pons Family:</strong> <a href="https://ponsfamily.com" target="_blank" rel="noopener noreferrer" class="explorer-mini-link">https://ponsfamily.com</a></li>
+                <li><strong data-translate data-es="Exploradores Oficiales (Robinhood Chain — ID 4663):" data-en="Official Explorers (Robinhood Chain — ID 4663):">Exploradores Oficiales (Robinhood Chain — ID 4663):</strong> <a href="https://robinhoodchain.blockscout.com" target="_blank" rel="noopener noreferrer" class="explorer-mini-link">https://robinhoodchain.blockscout.com</a> · <a href="https://robin.etherscan.io" target="_blank" rel="noopener noreferrer" class="explorer-mini-link">https://robin.etherscan.io</a></li>
+                <li><strong data-translate data-es="Documentación Abierta:" data-en="Open Documentation:">Documentación Abierta:</strong> <a href="https://github.com/linguamemecoin/Tender-Parakeet/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="explorer-mini-link">README.md en GitHub (https://github.com/linguamemecoin/Tender-Parakeet/blob/main/README.md)</a></li>
+                <li data-translate data-es="Fines Educativos: Todo el contenido de este sitio web y de nuestro canal en Binance Square tiene fines 100 % informativos y de práctica técnica. No constituye asesoría financiera, legal ni fiscal, ni representa una oferta de inversión o promesa de rentabilidad." data-en="Educational Purposes: All content on this website and our Binance Square channel is 100% informational and for technical practice. It does not constitute financial, legal, or tax advice, nor an investment offer or promise of return."><strong>Fines Educativos:</strong> Todo el contenido de este sitio web y de nuestro canal en Binance Square tiene fines 100 % informativos y de práctica técnica. No constituye asesoría financiera, legal ni fiscal, ni representa una oferta de inversión o promesa de rentabilidad.</li>
+                <li data-translate data-es="Riesgo de Mercado e Irreversibilidad: Los activos digitales y las memecoins conllevan riesgo extremo de volatilidad y pérdida total de capital. Todas las transacciones en la blockchain son definitivas e irreversibles y ocurren bajo la exclusiva responsabilidad y custodia del usuario." data-en="Market Risk & Irreversibility: Digital assets and memecoins carry extreme volatility risk and total loss of capital. All blockchain transactions are final and irreversible under the sole responsibility and custody of the user."><strong>Riesgo de Mercado e Irreversibilidad:</strong> Los activos digitales y las memecoins conllevan riesgo extremo de volatilidad y pérdida total de capital. Todas las transacciones en la blockchain son definitivas e irreversibles y ocurren bajo la exclusiva responsabilidad y custodia del usuario.</li>
+                <li data-translate data-es="Fallas Técnicas y Terceros: Project Lingua no se hace responsable por fallos técnicos, descarga de batería, cortes de energía o internet, defectos físicos en los dispositivos del usuario ni por vulnerabilidades o interrupciones en billeteras, puentes, navegadores o plataformas externas." data-en="Technical Failures & Third Parties: Project Lingua is not responsible for technical failures, battery drain, power or internet outages, physical device defects, or vulnerabilities/interruptions in external wallets, bridges, browsers, or platforms."><strong>Fallas Técnicas y Terceros:</strong> Project Lingua no se hace responsable por fallos técnicos, descarga de batería, cortes de energía o internet, defectos físicos en los dispositivos del usuario ni por vulnerabilidades o interrupciones en billeteras, puentes, navegadores o plataformas externas.</li>
+                <li data-translate data-es="Independencia y Cumplimiento Local: Iniciativa comunitaria independiente sin afiliación ni respaldo de Robinhood Markets, Inc., Pons Labs, LLC ni Uniswap Labs. Cada usuario es responsable de cumplir las leyes vigentes en su jurisdicción antes de interactuar con herramientas descentralizadas." data-en="Independence & Local Compliance: Independent community initiative with no affiliation or endorsement from Robinhood Markets, Inc., Pons Labs, LLC, or Uniswap Labs. Each user is responsible for complying with local laws before interacting with decentralized tools."><strong>Independencia y Cumplimiento Local:</strong> Iniciativa comunitaria independiente sin afiliación ni respaldo de Robinhood Markets, Inc., Pons Labs, LLC ni Uniswap Labs. Cada usuario es responsable de cumplir las leyes vigentes en su jurisdicción antes de interactuar con herramientas descentralizadas.</li>
+            </ul>
+            <div class="footer-timestamp" data-translate data-es="Actualizado a 14 de diciembre de 2026 — Tender Parakeet ($THND) · Project Lingua" data-en="Updated December 14, 2026 — Tender Parakeet ($THND) · Project Lingua">Actualizado a 14 de diciembre de 2026 — Tender Parakeet ($THND) · Project Lingua</div>
+        </footer>
+
+    </main>
+
+    <div id="notification-area" class="notif-anchor"></div>
+</body>
+</html>
